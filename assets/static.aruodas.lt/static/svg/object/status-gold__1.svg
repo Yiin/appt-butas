@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="42px" height="45px" viewBox="0 0 42 45" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>8A9888BD-1DA6-4161-86D8-8EDFBE782EBA</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#EF9D05" offset="0%"></stop>
+            <stop stop-color="#FAC02A" offset="100%"></stop>
+        </linearGradient>
+        <path d="M40,19.7279357 C40,30.7834834 32.0216533,40.5396354 20.9997767,43 C9.97816802,40.5448689 2,30.7937759 2,19.7395367 L2,9.05190545 C8.74223082,7.83075097 15.1298565,5.46014122 21.0012058,2 C26.8778251,5.4473191 33.2633071,7.81688214 40,9.05059707 L40,19.7279357 Z" id="path-2"></path>
+        <filter x="-3.9%" y="-3.7%" width="107.9%" height="107.3%" filterUnits="objectBoundingBox" id="filter-3">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="0.5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#EF9D05" offset="0%"></stop>
+            <stop stop-color="#FAC02A" offset="100%"></stop>
+        </linearGradient>
+        <polygon id="path-5" points="13 20.8324044 20.8510608 14 23.2361028 16.0756369 23.2361028 14.0864649 25.9192063 14.0864649 25.9192063 18.0648886 29 20.8324044 29 30 13 30"></polygon>
+        <filter x="-25.0%" y="-27.0%" width="150.0%" height="152.0%" filterUnits="objectBoundingBox" id="filter-6">
+            <feMorphology radius="1" operator="dilate" in="SourceAlpha" result="shadowSpreadOuter1"></feMorphology>
+            <feOffset dx="0" dy="0" in="shadowSpreadOuter1" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="1" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feComposite in="shadowBlurOuter1" in2="SourceAlpha" operator="out" result="shadowBlurOuter1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.5 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Partnerio-zenkliukai" transform="translate(-55.000000, -142.000000)" fill-rule="nonzero">
+            <g id="auksas" transform="translate(55.000000, 142.000000)">
+                <g id="warranty">
+                    <path d="M41.2531809,7.41221949 L41.1917281,7.4017605 C34.176989,6.20381012 27.542247,3.75710854 21.4718604,0.129771042 C21.1817416,-0.0435494382 20.8160926,-0.043285766 20.5263348,0.13073784 C14.4982704,3.75042884 7.90512859,6.18965972 0.930004512,7.3809304 L0.746548353,7.41221949 C0.314844337,7.4859598 0,7.85105781 0,8.27794299 L0,19.7824854 C0,25.642159 2.07649271,31.3838833 5.84704467,35.9500694 C9.61750639,40.5161675 14.9301549,43.722948 20.8063468,44.9796094 C20.8702361,44.9931445 20.9350278,45 21,45 C21.0650624,45 21.1301248,44.9931445 21.1940141,44.9795215 C27.0707475,43.7199597 32.3835765,40.5106304 36.153587,35.9427744 C39.9236878,31.3749185 42,25.6316121 42,19.7707959 L42,8.27794299 C42,7.85088203 41.6849752,7.48578402 41.2531809,7.41221949 Z" id="Path" fill="url(#linearGradient-1)"></path>
+                    <g id="Path">
+                        <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-2"></use>
+                        <use fill="#FFFFFF" xlink:href="#path-2"></use>
+                    </g>
+                    <path d="M38,19.998381 C38,29.9753386 30.8614793,38.779671 20.9998002,41 C11.1383609,38.7843939 4,29.9846271 4,20.0088502 L4,10.3639147 C10.0325223,9.26189721 15.7477664,7.12256647 21.0010789,4 C26.2591066,7.11099528 31.9724327,9.24938144 38,10.3627339 L38,19.998381 Z" id="Path" stroke="#F6B41D" stroke-width="0.7" fill="#FFFFFF"></path>
+                </g>
+                <g id="Fill-1">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-6)" xlink:href="#path-5"></use>
+                    <path stroke="#FFFFFF" stroke-width="1" d="M20.8510646,13.3371733 L22.7361028,14.9776705 L22.7361028,13.5864649 L26.4192063,13.5864649 L26.4192063,17.8419278 L29.5,20.6094436 L29.5,30.5 L12.5,30.5 L12.5,20.6047073 L20.8510646,13.3371733 Z" fill="url(#linearGradient-4)" fill-rule="evenodd"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

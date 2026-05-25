@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="12px" height="14px" viewBox="0 0 12 14" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>price up</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="price-up" transform="translate(6.000000, 7.000000) scale(-1, -1) translate(-6.000000, -7.000000) " fill-rule="nonzero">
+            <polygon id="Path" fill="#A4A4A4" transform="translate(3.230769, 3.733333) scale(-1, -1) translate(-3.230769, -3.733333) " points="1.73851872 1.49162164e-13 1.73851872 3.4769157 7.10542736e-15 3.4769157 3.23078548 7.46666667 6.46153846 3.4769157 4.72305224 3.4769157 4.72305224 0.000188529283"></polygon>
+            <polygon id="Path" fill="#ED1C24" points="5.25282894 4.66666667 5.25282894 8.01537355 2.76923077 8.01537355 7.3846386 14 12 8.01537355 9.51644825 8.01537355 9.51644825 4.66694946"></polygon>
+        </g>
+    </g>
+</svg>

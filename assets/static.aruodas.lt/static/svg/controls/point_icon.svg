@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="26px" viewBox="0 0 18 26" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 50.2 (55047) - http://www.bohemiancoding.com/sketch -->
+    <title>point_icon</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="papildomi-elementai-prie-foto" transform="translate(-224.000000, -40.000000)" fill="#D8101A">
+            <g id="location" transform="translate(191.000000, 29.000000)">
+                <g id="zemelapis">
+                    <g id="point_icon" transform="translate(33.000000, 11.000000)">
+                        <path d="M16.6139085,13.3762777 C16.4782711,13.6368034 12.279262,21.1493993 10.0774302,25.085562 C9.44860931,26.2087892 8.53365571,26.2087892 7.9048348,25.085562 C6.13435886,21.91846 1.50495248,13.6279956 1.31371807,13.2576041 C0.45436145,11.8947118 0,10.3250679 0,8.71926555 C0,3.9120571 4.03749035,0 8.99999927,0 C13.9625082,0 17.9999985,3.9120571 17.9999985,8.71972912 C18.0009571,10.3533456 17.5307793,11.9457044 16.6139085,13.3762777 Z M9,13.4408417 C11.6726262,13.4408417 13.8461538,11.3755036 13.8461538,8.8395133 C13.8461538,6.30253529 11.6721053,4.237691 9,4.237691 C6.32841573,4.237691 4.15384615,6.30204142 4.15384615,8.8395133 C4.15384615,11.3755036 6.32841573,13.4408417 9,13.4408417 Z" id="Combined-Shape"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

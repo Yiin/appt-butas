@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="31px" viewBox="0 0 31 31" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 50.2 (55047) - http://www.bohemiancoding.com/sketch -->
+    <title>direction_icon</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="papildomi-elementai-prie-foto" transform="translate(-300.000000, -39.000000)" fill="#D8101A">
+            <g id="location" transform="translate(191.000000, 29.000000)">
+                <g id="direction_icon" transform="translate(84.000000, 0.000000)">
+                    <path d="M26.9194546,22.6714884 L37.6714874,11.9194688 C39.233582,10.3573742 41.7662368,10.3573713 43.328335,11.9194622 L54.0805215,22.6715586 C55.6426223,24.2336521 55.6426283,26.7663121 54.0805348,28.3284129 C54.0805304,28.3284173 54.0805259,28.3284217 54.0805215,28.3284261 L43.3283483,39.0805358 C41.7662475,40.6426293 39.2335875,40.6426234 37.671494,39.0805225 L26.9194546,28.3283427 C25.3573699,26.7662434 25.3573758,24.2335937 26.9194678,22.6715017 L26.9194546,22.6714884 Z M44.1380099,20.7163494 L44.1388364,24.0320534 L34.8520548,24.0320534 L34.8520548,30.9630752 L36.6231696,30.9630752 L36.6231696,25.8031683 L44.1392496,25.8031683 L44.1400762,29.1188724 L50.5605446,24.9160759 L44.1380099,20.7163494 Z"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

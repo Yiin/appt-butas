@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head lang="lt">
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+    <meta name="format-detection" content="telephone=no"/>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <link rel="shortcut icon" href="https://static.aruodas.lt/static/img/favicon.ico"/>
+    <meta http-equiv="Content-Language" content="lt" />
+        <title>Aruodas.lt - Nr.1 nekilnojamo turto portalas</title>
+    <meta name="googlebot" content="noodp"/>
+    <meta name="description"
+          content="Nekilnojamojo turto skelbimai, butai, butų nuoma, namai, patalpos, sklypai"/>
+    <meta name="identifier-url" content="https://m.aruodas.lt/"/>
+        <script>
+        var staticUrl = 'https://static.aruodas.lt';
+    </script>
+    <style>
+        .toggle-user-menu .icon-user:before,
+        .user-menu .icon-user:before,
+        .popup-toolbar .icon-close:before,
+        .title-bar .icon-close:before,
+        .price-change .icon-down:before,
+        .note-actions .icon-cancel:before,
+        .map-container .icon-close:before,
+        .street-container .icon-close:before,
+        .obj-close-inmap .icon-close:before,
+        .luminor-header .icon-close:before,
+        .icon-close-link .icon-close:before,
+        .label-option-input .icon-close:before,
+        .user-menu-container .icon-pdf:before
+        {
+            display: none!important;
+        }
+    </style>
+    <link rel="apple-touch-icon" href="https://static.aruodas.lt/static/img/mobile/apple-touch-icon.png"/>
+        <link href="https://static.aruodas.lt/static/css/mobile.css?v=nenewbo1164496622s5169q489qq484qn6461621o014s" rel="stylesheet" type="text/css"/>
+    <link href="https://static.aruodas.lt/static/css/migrate-mobile.css?v=nenewbo1164496622s5169q489qq484qn6461621o014s" rel="stylesheet" type="text/css"/>
+                <link rel="stylesheet" href="https://static.aruodas.lt/static/css/smart_login/smart-login-mobile.css?v=nenewbo1164496622s5169q489qq484qn6461621o014s"/>
+    <link rel="stylesheet" href="https://static.aruodas.lt/static/css/opendoor/open-door.css?v=nenewbo1164496622s5169q489qq484qn6461621o014s"/>
+    <link rel="stylesheet" href="https://static.aruodas.lt/static/css/mobile/dialog/modal-dialog.css?v=nenewbo1164496622s5169q489qq484qn6461621o014s" />
+                                        <meta name="robots" content="index, follow" />
+                                <link rel="canonical" href="https://www.aruodas.lt/static/svg/popup/form_link_error.svg"/>
+    <link rel="alternate" hreflang="lt" href="https://m.aruodas.lt/static/svg/popup/form_link_error.svg"/>
+    <link rel="alternate" hreflang="en" href="https://m.en.aruodas.lt/static/svg/popup/form_link_error.svg"/>
+    <link rel="alternate" hreflang="ru" href="https://m.ru.aruodas.lt/static/svg/popup/form_link_error.svg"/>
+
+
+            <link rel="stylesheet" type="text/css" href="https://static.aruodas.lt/static/css/mobile/top_menu_header.css?v=nenewbo1164496622s5169q489qq484qn6461621o014s" />                    <meta property="og:site_name" content="Aruodas.lt"/>
+    <meta property="og:type" content="website"/>
+        
+<script type="text/javascript">
+    var lastUrl = window.location.href, initialHash;
+
+    if (history.pushState) {
+        window.onpopstate = function(e) {
+            if (!e.state) {
+                if (initialHash) {
+                    //window.location.hash = 'test';
+                    window.location.hash = initialHash.substring(1);
+                }
+                return
+            }
+
+                        if (document.location.href != lastUrl) {
+                //alert(lastUrl + ' != ' + document.location.href);
+                var newUrl = document.location.href;
+                history.pushState({}, null, lastUrl);
+                location.href = newUrl;
+            }
+                    }
+    }
+</script>
+    <link rel="stylesheet" href="https://static.aruodas.lt/static/css/popup/popupv3.css?v=nenewbo1164496622s5169q489qq484qn6461621o014s"/>
+<script type="text/javascript" src="https://static.aruodas.lt/static/js/utils/popup-launcher.js?v=nenewbo1164496622s5169q489qq484qn6461621o014s"></script>
+
+
+    <link rel="stylesheet" href="https://static.aruodas.lt/static/css/password/password_strength.css?v=nenewbo1164496622s5169q489qq484qn6461621o014s"/>
+    <script type="text/javascript">
+        var locale = 'lt';
+    </script>
+    <script type="text/javascript" src="https://static.aruodas.lt/static/js/nanoajax.min.js?v=nenewbo1164496622s5169q489qq484qn6461621o014s"></script>
+    <script type="text/javascript" src="https://static.aruodas.lt/static/js/smart_login/login.js?v=nenewbo1164496622s5169q489qq484qn6461621o014s"></script>
+
+<script type="text/javascript">
+            function initPasswordStrength(passElement) {
+            new PasswordStrength({
+                passwordElement: passElement,
+                emailElement: null,
+                statusText: {
+                    '-1': 'Slaptažodis per trumpas',
+                    0: 'Slaptažodis silpnas',
+                    1: 'Slaptažodis silpnas',
+                    2: 'Slaptažodis vidutinis',
+                    3: 'Stiprus slaptažodis',
+                    4: 'Labai stiprus slaptažodis',
+                }
+            }).init();
+        }
+    </script>
+</head>
+<body class=" ">
+
+<div id="popupV3PlaceHolder" class="mobile"></div>
+
+<div class="main-container">
+    <div class="body-container" id="divBodyContainer">
+                    <div id="bodyHeaderContainer" class="
+body-header-container
+">
+    <div class="body-header">
+        <ul class="top-menu-header">
+                                        <li class="top-menu-add">
+                    <a href="/ideti-skelbima/">
+                        <span class="icon-new-object-small"></span>
+                        <span class="top-menu-new-text top-menu-separator-add"> Įdėti</span>
+                    </a>
+                </li>
+                        <li class="top-menu-searches">
+                <a href="/paieskos/">
+                                            <span class="icon-search-count-header top-menu-badge-grey" data-count="0"></span>
+                                        <span class="top-menu-new-text"> Paieškos</span>
+                </a>
+            </li>
+            <li class="top-menu-saved balloon-cont">
+                <a href="/prisijungti/?saveAdvert=1&return_url=%2Fstatic%2Fsvg%2Fpopup%2Fform_link_error.svg"
+                >
+                    <span class="icon-saved-objects-header top-menu-badge-grey" data-count="0"></span>
+                    <span class="top-menu-new-text">Įsiminti</span>
+                </a>
+            </li>
+            <li class="top-menu-user">
+                <a href="#menu" class="toggle-user-menu" style="position: relative;">
+                    <div class="user-image-smart-wrapper ">
+                                                    <span class="icon-no-user-header"></span>
+                                            </div>
+                    <span class="top-menu-new-text">Meniu</span>
+                </a>
+            </li>
+        </ul>
+                                    <a class="aruodas-logo" href="/"><span class="icon-aruodas-logo3"></span></a>
+                            <div class="clear"></div>
+    </div>
+        </div>
+                <div class="clear"></div>
+                <div class="body-content-container ">
+                        <div class="object-content">
+    <div class="block-404">
+        <div class="help">
+            <h1>Šiame puslapyje nėra informacijos, kurios jūs ieškote</h1>
+            <span class="describe">Patikslinkite nuorodą arba <a href="/"><strong>grįžkite į pradžią</strong></a> ir pabandykite ieškoti iš naujo</span>
+
+            <strong class="list-title">Populiarios kategorijos:</strong>
+            <ul>
+                <li>
+                    <a href="/butai/">
+                        Butai pardavimui                    </a>
+                </li>
+                <li>
+                    <a href="/butu-nuoma/">
+                        Butai nuomai                    </a>
+                </li>
+                <li>
+                    <a href="/namai/">
+                        Namai pardavimui                    </a>
+                </li>
+                <li>
+                    <a href="/sklypai/">
+                        Sklypai                    </a>
+                </li>
+                <li>
+                    <a href="/patalpos/">
+                        Patalpos pardavimui                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+        </div>
+                                                                <div class="footer-wrapper  ">
+                                            <div class="new-mobile-footer  ">
+    <div class="new-mobile-footer__col">
+        <a class="footer-contact-link" href="/dalyvio-taisykles/?return_url=%2Fstatic%2Fsvg%2Fpopup%2Fform_link_error.svg">
+            Naudojimosi taisyklės        </a>
+        <a class="footer-contact-link" href="/privatumo-politika/?return_url=%2Fstatic%2Fsvg%2Fpopup%2Fform_link_error.svg">
+            Privatumo politika        </a>
+        <a class="footer-contact-link" href="/duk/?return_url=%2Fstatic%2Fsvg%2Fpopup%2Fform_link_error.svg">
+            D.U.K.        </a>
+        <a class="footer-contact-link" href="/paslaugu-kainynas/?return_url=%2Fstatic%2Fsvg%2Fpopup%2Fform_link_error.svg">
+            Reklama        </a>
+        <a href="#" class="footer-contact-link ot-sdk-show-settings lt"></a>
+        <a class="footer-contact-link" href="/kontaktai/?return_url=%2Fstatic%2Fsvg%2Fpopup%2Fform_link_error.svg">
+            Kontaktai        </a>
+    </div>
+    <div class="new-mobile-footer__col">
+        <div class="new-mobile-footer__langs">
+                                                <a class="footer-lang-link selected-lang" href="https://m.aruodas.lt/static/svg/popup/form_link_error.svg">LT</a>
+                                                                <a class="footer-lang-link" href="https://m.en.aruodas.lt/static/svg/popup/form_link_error.svg">EN</a>
+                                                                <a class="footer-lang-link" href="https://m.ru.aruodas.lt/static/svg/popup/form_link_error.svg">RU</a>
+                                    </div>
+                    <a class="footer-contact-link" href="https://www.aruodas.lt/static/svg/popup/form_link_error.svg?force_full=1">
+                Pilna versija            </a>
+            </div>
+</div>
+<div class="payment-footer-wrapper">
+    <div class="payment-footer-text">
+        Saugūs mokėjimai    </div>
+    <div class="payment-footer-items">
+        <div class="payment-footer-item">
+            <img src="https://static.aruodas.lt/static/svg/banks/footer/swedbank.svg" />
+        </div>
+        <div class="payment-footer-item">
+            <img src="https://static.aruodas.lt/static/svg/banks/footer/seb.svg" />
+        </div>
+        <div class="payment-footer-item">
+            <img src="https://static.aruodas.lt/static/svg/banks/footer/luminor.svg" />
+        </div>
+        <div class="payment-footer-item">
+            <img src="https://static.aruodas.lt/static/svg/banks/footer/artea.svg" />
+        </div>
+        <div class="payment-footer-item">
+            <img src="https://static.aruodas.lt/static/svg/banks/footer/citadele.svg" />
+        </div>
+        <div class="payment-footer-item">
+            <img src="https://static.aruodas.lt/static/svg/banks/footer/revolut1.svg" />
+        </div>
+        <div class="payment-footer-item">
+            <img src="https://static.aruodas.lt/static/svg/banks/footer/paysera.svg" />
+        </div>
+        <div class="payment-footer-item">
+            <img src="https://static.aruodas.lt/static/svg/banks/footer/mastercard.svg" />
+        </div>
+        <div class="payment-footer-item">
+            <img src="https://static.aruodas.lt/static/svg/banks/footer/visa.svg" />
+        </div>
+        <div class="payment-footer-item">
+            <img src="https://static.aruodas.lt/static/svg/banks/footer/apple-pay.svg" />
+        </div>
+    </div>
+</div>
+                                    </div>
+                        <div class="user-menu-container">
+    <h2 class="user-menu-title" translate="no">
+                                    <div class="menu-identity-top">
+                    <span translate="no" class="icon-no-user-side-menu"></span>
+                    <span class="menu-identity-wrapper">
+                        Mano aruodas<br/>
+                        <span class="small-menu-subtitle">
+                        </span>
+                    </span>
+                    <a href="#menu" class="toggle-user-menu menu-icon">
+                        <span class="icon-back"></span>
+                    </a>
+                </div>
+                        </h2>
+            <ul class="user-menu">
+            <li>
+                <a href="/ideti-skelbima/">
+                    <span class="icon-new-advert"></span>
+                    <span>Įdėti skelbimą</span>
+                </a>
+            </li>
+            <li>
+<!--                <a href="--><!--">-->
+                <a href="javascript:openV3Popup('/prisijungti/popup/');">
+                    <span class="icon-login-menu"></span>
+                    <span>Prisijungti</span>
+                </a>
+            </li>
+            <li>
+                <a href="javascript:openV3Popup('/prisijungti/popup/', '/isiminti-skelbimai/');">
+                    <span class="icon-saved-ads"></span>
+                    <span>
+                        Įsiminti skelbimai                                                    <span id="countBalloon2" class="hide side-menu-count">0</span>
+                                            </span>
+                </a>
+            </li>
+            <li>
+                <a href="/paieskos/" onclick="gtag('event', 'mobile-searches-menu', {'event_category': 'searches-menu', 'event_action': 'Click'});">
+                    <span class="icon-saved-search"></span>
+                    <span>
+                        Išsaugotos paieškos                                                    <span class="side-menu-count hide">0</span>
+                                            </span>
+                </a>
+            </li>
+                    </ul>
+        <div class="lang-controls">
+                            <a
+                    href="https://m.aruodas.lt/static/svg/popup/form_link_error.svg"
+                                    class="selected"
+                            >
+                LT            </a>
+                    <a
+                    href="https://m.en.aruodas.lt/static/svg/popup/form_link_error.svg"
+                            >
+                EN            </a>
+                    <a
+                    href="https://m.ru.aruodas.lt/static/svg/popup/form_link_error.svg"
+                            >
+                RU            </a>
+            </div>
+    <ul class="user-menu__bottom">
+        <li>
+            <a href="/interjeras/?return_url=%2Fstatic%2Fsvg%2Fpopup%2Fform_link_error.svg">
+                Interjero idėjos            </a>
+        </li>
+        <li>
+            <a href="/dalyvio-taisykles/?return_url=%2Fstatic%2Fsvg%2Fpopup%2Fform_link_error.svg">
+                Naudojimosi taisyklės            </a>
+        </li>
+        <li>
+            <a href="/privatumo-politika/?return_url=%2Fstatic%2Fsvg%2Fpopup%2Fform_link_error.svg">
+                Privatumo politika            </a>
+        </li>
+        <li>
+            <a href="/duk/?return_url=%2Fstatic%2Fsvg%2Fpopup%2Fform_link_error.svg">
+                D.U.K.            </a>
+        </li>
+        <li>
+            <a href="/kontaktai/?return_url=%2Fstatic%2Fsvg%2Fpopup%2Fform_link_error.svg">
+                Kontaktai            </a>
+        </li>
+        <li>
+            <a href="https://www.aruodas.lt/static/svg/popup/form_link_error.svg?force_full=1">
+                Pilna versija            </a>
+        </li>
+    </ul>
+</div>
+            </div>
+</div>
+    <script async='async' src='https://securepubads.g.doubleclick.net/tag/js/gpt.js'></script>
+<script>
+    var lazyZones = {};
+    var staticZones = {};
+    var googletag = googletag || {};
+    googletag.cmd = googletag.cmd || [];
+    </script>
+    <script type="text/javascript">
+        window.addEventListener('load', function() {
+            var elementID;
+            var zoneOnScreen = function(obj) {
+                var rect = obj.getBoundingClientRect();
+                var viewHeight = Math.max(document.documentElement.clientHeight, window.innerHeight);
+                return !(rect.bottom < 0 || rect.top - 500 - viewHeight >= 0);
+            }
+            
+            var staticZonesItems = document.getElementsByClassName('staticbanner');
+            if (staticZones) {
+                for (var i = 0; i < staticZonesItems.length; i++) {
+                    elementID = staticZonesItems[i].getAttribute('id');
+                    googletag.cmd.push(function() {
+                        googletag.defineOutOfPageSlot(
+                            staticZones[elementID]['unit'],
+                            elementID
+                        ).addService(googletag.pubads());
+                        googletag.display(elementID);
+                        googletag.pubads().refresh();
+                    });
+                }
+            }
+
+            var lazyZonesItems = document.getElementsByClassName('lazybanner');
+            if (lazyZonesItems.length > 0) {
+                var lazyListener = function() {
+                    for (var key in lazyZones) {
+                        if (zoneOnScreen(document.getElementById(key))) {
+                            // if banner from inside gallery, dont load it now
+                            if (key != 'div-gpt-ad-1680693038182-0') {
+                                googletag.cmd.push(function() {
+                                    googletag.defineSlot(
+                                        lazyZones[key]['unit'],
+                                        lazyZones[key]['sizes'],
+                                        key
+                                    ).addService(googletag.pubads());
+                                    googletag.display(key);
+                                    let slot = googletag.pubads().getSlots().filter(slot => slot.getSlotElementId() === key);
+                                    googletag.pubads().refresh(slot);
+                                });
+                                delete lazyZones[key];
+                            }
+                        }
+                    }
+                };
+
+                window.addEventListener('scroll', lazyListener);
+                lazyListener();
+            }
+        });
+    </script>
+<script type="text/javascript" src="https://static.aruodas.lt/static/js/promise.min.js"></script>
+<script type="text/javascript" src="https://static.aruodas.lt/static/js/jx.js"></script>
+<script type="text/javascript" src="https://static.aruodas.lt/static/js/mobile.js?v=nenewbo1164496622s5169q489qq484qn6461621o014s"></script>
+<script type="text/javascript" src="https://static.aruodas.lt/static/js/mobile-lazyload.js?v=nenewbo1164496622s5169q489qq484qn6461621o014s"></script>
+<script type="text/javascript" src="https://static.aruodas.lt/static/js/utils/external-script-loader.js?v=nenewbo1164496622s5169q489qq484qn6461621o014s"></script>
+<script type="text/javascript" src="https://static.aruodas.lt/static/js/utils/last-location-setter.js?v=nenewbo1164496622s5169q489qq484qn6461621o014s"></script>
+<script type="text/javascript" src="https://static.aruodas.lt/static/js/dialog/modal_dialog.js?v=nenewbo1164496622s5169q489qq484qn6461621o014s"></script>
+<script type="text/javascript">
+    initToggleUserMenu('.toggle-user-menu', '#divBodyContainer');
+</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2XD8PMX8TR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2XD8PMX8TR', {'anonymize_ip': true,'dimension1': 0});
+  var tagId = 'G-2XD8PMX8TR';
+  gtag('get', tagId, 'client_id', (client_id) => {
+      document.cookie = 'ga_client_id=' + client_id + '; Path=/';
+  });
+  gtag('get', tagId, 'session_id', (session_id) => {
+      document.cookie = 'ga_session_id=' + session_id + '; Path=/';
+  });
+    gtag('event', 'page_view', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'page_path': window.location.pathname,
+  });
+
+  gtag('event', 'log_in_status', {
+      'event_category': 'user_status',
+      'event_action': 'page_view',
+      'value': 0,
+  });
+
+  gtag('event', 'mobile_app', {
+      'event_category': 'app_type',
+      'event_action': 'page_view',
+      'value': 'none',
+  });
+
+  gtag('event', 'mobile_version', {
+      'event_category': 'mobile_version',
+      'event_action': 'page_view',
+      'value': '1',
+  });
+  </script>
+
+
+            <!-- OneTrust Cookies Consent Notice start for aruodas.lt -->
+                    <script src="https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"  type="text/javascript" charset="UTF-8" data-domain-script="019f1bb0-f7e5-4491-aae5-6794650bf74f" ></script>
+                <script type="text/javascript">
+            function OptanonWrapper() { }
+        </script>
+        <!-- OneTrust Cookies Consent Notice end for aruodas.lt -->
+            <!-- (C) 2000-2012 Gemius SA - gemiusAudience -->
+            <script type="text/javascript">
+            <!--//--><![CDATA[//><!--
+            (function() {
+                var gemiusCmpStartDone = false;
+                function gemiusAudienceCmpStart() {
+                    if (gemiusCmpStartDone) {
+                        return;
+                    }
+                    gemiusCmpStartDone = true;
+                    window.pp_gemius_identifier = ".FhKiHPvhxHpZ5XY_2j_9HXWrtD1Bc8aiOTyAUMMwtb.H7";
+                    window.pp_gemius_use_cmp = true;
+                    window.pp_gemius_cmp_timeout = 20000;
+                    function gemius_pending(i) {
+                        window[i] = window[i] || function() {
+                            var x = window[i + '_pdata'] = window[i + '_pdata'] || [];
+                            x[x.length] = Array.prototype.slice.call(arguments, 0);
+                        };
+                    }
+                    (function(cmds) {
+                        var c;
+                        while (c = cmds.pop()) {
+                            gemius_pending(c);
+                        }
+                    })([
+                        'gemius_cmd', 'gemius_hit', 'gemius_event', 'gemius_init', 'pp_gemius_hit', 'pp_gemius_event',
+                        'pp_gemius_init'
+                    ]);
+                    window.pp_gemius_cmd = window.pp_gemius_cmd || window.gemius_cmd;
+                    (function(d, t) {
+                        try {
+                            var gt = d.createElement(t), s = d.getElementsByTagName(t)[0],
+                                l = 'http' + ((location.protocol == 'https:') ? 's' : '');
+                            gt.setAttribute('async', 'async');
+                            gt.setAttribute('defer', 'defer');
+                            gt.src = l + '://galt.hit.gemius.pl/xgemius.min.js';
+                            s.parentNode.insertBefore(gt, s);
+                        } catch (e) {
+                        }
+                    })(document, 'script');
+                }
+                window.googlefc = window.googlefc || {};
+                window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+                window.googlefc.callbackQueue.push({
+                    'CONSENT_API_READY': gemiusAudienceCmpStart
+                });
+                if (typeof __tcfapi === 'function') {
+                    __tcfapi('addEventListener', 2, function(tcData, success) {
+                        if (!success || !tcData) {
+                            return;
+                        }
+                        if (
+                            tcData.eventStatus === 'tcloaded'
+                            || tcData.eventStatus === 'useractioncomplete'
+                        ) {
+                            gemiusAudienceCmpStart();
+                        }
+                    });
+                }
+                setTimeout(gemiusAudienceCmpStart, 4000);
+            })();
+            //--><!]]>
+        </script>
+<script type='text/javascript'>
+    var axel = Math.random() + '';
+    var a = axel * 10000000000000;
+    document.write('<img src="https://pubads.g.doubleclick.net/activity;dc_iu=/22205025133/DFPAudiencePixel;ord=' + a + '?" style="position:absolute" width=1 height=1 border=0/>');
+</script>
+<noscript>
+    <img src="https://pubads.g.doubleclick.net/activity;dc_iu=/22205025133/DFPAudiencePixel;ord=1?" style="position:absolute" width=1 height=1 border=0/>
+</noscript>
+            <script type="text/javascript">
+    var showPopupOnChat = true;
+</script>
+
+    <script src="https://static.aruodas.lt/static/js/chat_mobile.js?v=nenewbo1164496622s5169q489qq484qn6461621o014s"></script>
+
+    <script type="text/javascript">
+        var isApp = 0;
+        var currentPushToken = ''
+    </script>
+    <script type="module" src="https://static.aruodas.lt/static/js/notifications/firebase_10_13/firebase.js?v=nenewbo1164496622s5169q489qq484qn6461621o014s"></script>
+<script src="https://static.aruodas.lt/static/js/notifications/firebase_10_13/push.js?v=nenewbo1164496622s5169q489qq484qn6461621o014s"></script>
+
+
+    
+<script type="text/javascript">
+    const mailNotValidatedTitle = 'Patvirtinkite el. paštą, kad gautumėte pranešimus apie naujus objektus.';
+    const mailNotValidatedButton = 'Patvirtinti el. paštą';
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "http://schema.org",
+  "@type": "Organization",
+  "name": "Aruodas.lt",
+  "email": "info@aruodas.lt",
+  "logo": "https://static.aruodas.lt/static/img/aruodas_alert_icon_192x192_red-bg.png",
+  "url": "https://www.aruodas.lt",
+  "sameAs": [
+    "https://www.facebook.com/aruodas.lt/"
+  ]
+}
+</script>
+</body>
+</html>

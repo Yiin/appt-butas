@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>verified white outline</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="mob-icon" transform="translate(-107, -140)" fill-rule="nonzero">
+            <g id="verified-white-outline" transform="translate(108, 141)">
+                <circle id="Combined-Shape" stroke="#FFFFFF" fill="#339900" cx="7" cy="7" r="7"></circle>
+                <g id="Group-7" transform="translate(7, 6.125) rotate(-45) translate(-7, -6.125)translate(3.9375, 3.9375)" fill="#FFFFFF">
+                    <rect id="Rectangle-Copy-26" x="-1.78196418e-13" y="2.625" width="6.125" height="1.75" rx="0.875"></rect>
+                    <path d="M-0.4375,1.3125 L2.1875,1.3125 C2.67074915,1.3125 3.0625,1.70425085 3.0625,2.1875 C3.0625,2.67074915 2.67074915,3.0625 2.1875,3.0625 L-0.4375,3.0625 C-0.920749156,3.0625 -1.3125,2.67074915 -1.3125,2.1875 C-1.3125,1.70425085 -0.920749156,1.3125 -0.4375,1.3125 Z" id="Rectangle-Copy-27" transform="translate(0.875, 2.1875) rotate(-90) translate(-0.875, -2.1875)"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

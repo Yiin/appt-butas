@@ -1,0 +1,296 @@
+.travel-times-container .container {
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+    margin:15px;
+}
+
+.travel-times-container .header {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    padding: 23px 23px 0 34px;
+}
+
+.travel-times-container .header-icon {
+    display: flex;
+    align-items: center;
+}
+
+.travel-times-container .header-icon svg {
+    width: 40px;
+    height: 40px;
+}
+
+.travel-times-container .travel-times-header {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin-top: -9px;
+}
+
+.travel-times-container .tabs {
+    display: flex;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.travel-times-container .tab {
+    flex: 1;
+    padding: 11px;
+    text-align: center;
+    cursor: pointer;
+    color: #999;
+    position: relative;
+    transition: color 0.3s;
+    margin-left: 24px;
+    margin-right: 10px;
+    font-size: 13px;
+}
+
+.travel-times-container .tab.active {
+    color: #333;
+}
+
+.travel-times-container .drive-tab {
+    margin-right: 0;
+    padding-left: 41px;
+    padding-right: 34px;
+}
+
+.travel-times-container .transit-tab {
+    margin-left: 0;
+    margin-right: 24px;
+}
+
+.travel-times-container .tab-indicator {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    height: 3px;
+    background-color: #e53935;
+    transition: width 0.3s, transform 0.3s;
+}
+
+.travel-times-container .tab.active .tab-indicator {
+    width: 100%;
+}
+
+.travel-times-container .time-options {
+    display: flex;
+    position: relative;
+    padding: 22px 15px 20px 37px;
+}
+
+.travel-times-container .time-option {
+    padding: 8px 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 25px;
+    cursor: pointer;
+    color: #777;
+    transition: all 0.3s;
+    background: white;
+    z-index: 2;
+    font-size: 13px;
+}
+
+.travel-times-container .time-background {
+    border: 1px solid #e0e0e0;
+    color: #777;
+    background: #F5F5F5;
+    border-radius: 25px;
+    position: absolute;
+    width: 294px;
+    z-index: 0;
+    padding-left: 19px;
+    padding-right: 10px;
+    /* height: 33px; */
+}
+
+.travel-times-container .time-background .normal-label {
+    padding-left: 76px;
+}
+
+.travel-times-container .time-background .peak-label {padding-left: 22px;}
+
+.travel-times-container .time-option.active {
+    background-color: #fff;
+    color: #e53935;
+    border-color: #e53935;
+}
+
+.travel-times-container .destinations {
+    padding: 0 15px 4px 43px;
+}
+
+.travel-times-container .destination-item {
+    display: flex;
+    padding: 2px 0 4px;
+}
+
+.travel-times-container .destination-time {
+    font-size: 13px;
+    font-weight: bold;
+    width: 104px;
+    padding-top: 3px;
+    padding-left: 2px;
+}
+
+.travel-times-container .destination-distance {
+    color: #999;
+    width: 80px;
+    font-size: 13px;
+    padding-top: 3px;
+}
+
+.travel-times-container .destination-name {
+    flex: 1;
+    font-size: 13px;
+    padding-top: 2px;
+}
+
+.travel-times-container .destination-detail {
+    color: #777;
+    font-size: 0.9em;
+}
+
+.travel-times-container .time-to-your-destination {
+    color: #e53935;
+    cursor: pointer;
+    padding-left: 43px;
+    margin-bottom: 20px;
+}
+
+
+.travel-times-container .time-to-your-destination a {
+    font-size: 13px;
+}
+
+.travel-times-container .time-to-your-destination a:hover {
+    text-decoration: underline;
+}
+
+
+.travel-times-container .time-switcher {
+    padding-left: 46px;
+    padding-right: 46px;
+    z-index: 1;
+}
+
+.travel-times-container .time-normal {
+    padding-right: 14px;
+    border-left: 0;
+    border-radius: 0 25px 25px 0;
+    margin-left: -18px;
+    z-index: 1;
+    background: #F5F5F5;
+    padding-left: 26px;
+    display: none;
+}
+
+.travel-times-container .time-calculated-info {
+    font-size: 13px;
+    color: #999;
+    padding-left: 43px;
+    margin-bottom: 10px;
+}
+
+.travel-times-container-mobile-full {
+    margin-top:20px;
+    border: 1px solid rgba(241, 241, 241, 1);
+    border-radius: 10px;
+}
+
+.travel-times-container.travel-times-container-mobile-full .container {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+
+    .travel-times-container .container {
+        border-radius: 5px;
+    }
+
+    .travel-times-container .header {
+        padding-left: 33px;
+        padding-top: 23px;
+    }
+
+    .travel-times-container .travel-times-header {
+        font-size: 17px;
+        padding-left: 13px;
+    }
+
+    .travel-times-container .time-options {
+        padding: 19px 19px 15px;
+    }
+
+    .travel-times-container .time-option {
+    padding-left: 30px;
+    padding-right: 20px;
+    }
+
+    .travel-times-container .destination-time {
+        /* font-size: 16px; */
+        width: 87px;
+    }
+
+    .travel-times-container .destination-distance {
+        width: 67px;
+        /* font-size: 15px; */
+    }
+
+    .travel-times-container .tabs {
+        margin-top: 20px;
+    }
+
+    .travel-times-container .drive-tab {
+        padding-left: 0;
+        margin-left: 8px;
+        padding-right: 0;
+        padding-bottom: 10px;
+    }
+
+    .travel-times-container .transit-tab {
+    }
+
+    .travel-times-container .time-background {
+        width: 260px;
+        height: 36px;
+        margin-top: 0;
+    }
+
+    .travel-times-container .time-switcher {
+        padding-bottom: 7px;
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .travel-times-container .time-background .normal-label {
+        padding-left: 43px;
+    }
+
+    .travel-times-container .destinations {
+        padding-left: 16px;
+    }
+
+    .travel-times-container .destination-name {
+        /* font-size: 15px; */
+    }
+
+    .travel-times-container .time-to-your-destination {
+        padding-left: 17px;
+        margin-top: 4px;
+        margin-bottom: 20px;
+    }
+
+    .travel-times-container .destination-item {
+        padding-bottom: 3px;
+    }
+
+    .travel-times-container .time-calculated-info {
+        padding-left: 18px;
+        padding-right: 10px;
+    }
+
+    .travel-times-container .time-background .peak-label {padding-left: 2px;}
+}

@@ -1,0 +1,56 @@
+
+.obj-cont {
+    width: 100%;
+}
+.obj-thumb, .footer-strip, .box-right, .ad-box, .header-strip, .obj-toolbar, #objToolbar {
+    display: none;
+}
+.content, .obj-breadcrums {
+    padding:0;
+}
+
+.obj-contacts {
+    padding: 1px 16px;
+    min-height: 1px;
+}
+
+.obj-stats {
+    padding: 1px 8px;
+}
+
+.adv-info{
+    margin:0;
+}
+
+.action-bar-advert, .admin-actions-block, .luminor-wrapper, .messenger, .link-obj-thumb, .luminor-link, .img-usefull {
+    display: none;
+}
+
+.img-usefull + a, .img-usefull + a + a {
+    display: none;
+}
+
+.obj-photos {
+    overflow: hidden!important;
+}
+
+/* old html */
+
+.banners-right, .object-view-header, .banner-top, .new-menu-container, .error-div, .pagination, .ad-980-200 {
+	display: none;
+}
+
+.main {
+	margin:0;
+	padding: 0;
+}
+
+/* user pages */
+.user-menu, .remebered-controlls {
+	display: none;
+}
+
+.user-ads-title {
+	display: block;
+	position: static;
+}

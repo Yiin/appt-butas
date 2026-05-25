@@ -1,0 +1,284 @@
+.user-recommendation-list {
+    width: 1090px;
+    margin: 0 auto;
+    font-size: 0px;
+    margin-bottom: 32px;
+    padding-left: 30px;
+}
+
+.user-recommendation-list--container {
+    line-height: 275px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.user-recommendation-list--title {
+    display: inline-block;
+    color: #333;
+    font-size: 14px;
+    line-height: 16px;
+    font-weight: bold;
+    margin-right:16px;
+}
+
+
+.user-recommendation-list--title-link {
+    display: inline-block;
+    color: #D9111B;
+    font-size: 14px;
+    line-height: 16px;
+
+}
+
+.user-recommendation-list--like-tooltip {
+    display: inline-block;
+    font-size: 14px;
+    line-height: 28px;
+    margin-bottom: 8px;
+    margin-top: 12px;
+}
+
+.user-recommendation-list--like-tooltip-message {
+    color: #999999;
+    font-size: 12px;
+    margin-left:16px;
+    display: none;
+}
+
+.user-recommendation-list--img-like {
+    margin-left:8px;
+    vertical-align: top;
+    cursor: pointer;
+}
+
+.user-recommendation-list--img-like:hover {
+    background:url(../svg/recommend/liked.svg) no-repeat center center transparent;
+}
+
+.user-recommendation-list--img-dislike {
+    margin-left:8px;
+    vertical-align: bottom;
+    cursor: pointer;
+}
+
+.user-recommendation-list--img-dislike:hover {
+    background:url(../svg/recommend/disliked.svg) no-repeat center center transparent;
+}
+
+.recommend-list-title {
+    font-weight: normal;
+    font-size: 24px;
+}
+
+.user-recommendation-list--container-all {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    /*flex-flow: row wrap;*/
+    /*justify-content: space-between;*/
+    width: 1030px;
+}
+
+.user-recommendation-list--item {
+    display: inline-block;
+    width: 246px;
+    height: 256px;
+    line-height: 0px;
+    border: 1px solid #E9EBEA;
+    background: #fff;
+    padding: 10px;
+    margin-right: 19px;
+    vertical-align: middle;
+    position: relative;
+    transition: all 100ms linear;
+}
+
+.user-recommendation-list--container-all .user-recommendation-list--item {
+    margin-right: 0;
+    margin-bottom:16px;
+}
+
+.user-recommendation-list--item:hover {
+    box-shadow: 0 0 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.user-recommendation-list--hide-item {
+    cursor: pointer;
+    position: absolute;
+    top:6px;
+    right: 6px;
+    z-index: 4;
+}
+
+.user-recommendation-list--item-image {
+    display: inline-block;
+    height: 168px;
+    width: 224px;
+    vertical-align: top;
+    margin-bottom: 10px;
+    position: relative;
+}
+.user-recommendation-list--item-image img {
+    height: 168px;
+    width: 224px;
+    vertical-align: top;
+    object-fit: cover;
+}
+
+.user-recommendation-list--item-address {
+    display: inline-block;
+    width: 224px;
+    color: #333333;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 20px;
+    white-space: nowrap;overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.user-recommendation-list--item-description {
+    display: inline-block;
+    width: 224px;
+    color: #9B9B9B;
+    font-size: 12px;
+    line-height: 18px;
+}
+
+.user-recommendation-list--item-price {
+    display: inline-block;
+    width: 224px;
+    color: #D9111B;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 20px;
+}
+
+.user-recommendation-list--item-price-per {
+    color: #9B9B9B;
+    font-size: 12px;
+    line-height: 14px;
+    font-weight: normal;
+}
+
+.user-recommendation-list--like-tooltip-comment {
+    display: none;
+    grid-template-columns: 1fr 130px 43px;
+    grid-gap: 8px;
+}
+
+.user-recommendation-list--like-tooltip-comment textarea {
+    display: inline-block;
+    height: 32px;
+    line-height: 30px;
+    padding: 0;
+    padding-left: 8px;
+    border: 1px solid #E9EBEA;
+    background-color: #FFFFFF;
+}
+
+
+.user-recommendation-list--like-tooltip-comment button {
+    color: #D9111B;
+    font-size: 12px;
+    height: 32px;
+    border: 1px solid #E7E7E7;
+    border-radius: 5px;
+    background-color: #F5F5F5;
+}
+
+.user-recommendation-list-links {
+    font-size: 14px;
+    line-height: normal;
+}
+
+.in-map .user-recommendation-list--item:nth-child(4n) {
+     /* visibility: hidden; */
+}
+
+.user-recommendation-list--item-image .visited-layer {
+    display: inline-block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 168px;
+    width: 224px;
+    background: rgba(255, 255, 255, 0.4);
+    pointer-events: none;
+    z-index: 2;
+}
+
+.user-recommendation-list--item-image .visited-layer.project span {
+    bottom: 28px;
+}
+
+.user-recommendation-list--item-image .visited-layer span {
+    position: absolute;
+    bottom: 4px;
+    left: 4px;
+    display: inline-block;
+    border-radius: 3px;
+    font-size: 11px;
+    line-height: 19px;
+    color: #fff;
+    padding: 0 8px;
+    background: rgba(85, 85, 85, 0.85);
+}
+
+.user-recommendation-list--item-image .in-project {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 24px;
+    background-color: #E00D18;
+    color: #FFFFFF;
+    font-size: 17px;
+    line-height: 24px;
+    padding: 0 10px;
+}
+
+#recommendationListContainerV2Active,
+#recommendationListContainerV2Passive {
+
+}
+
+#recommendationListContainerV2Active .user-recommendation-list--hide-item,
+#recommendationListContainerV2Passive .user-recommendation-list--hide-item {
+    display: none;
+}
+
+#recommendationListContainerV2Active .user-recommendation-list--item,
+#recommendationListContainerV2Passive .user-recommendation-list--item {
+    visibility: visible;
+}
+
+#recommendationListContainerV2Active .user-recommendation-list--title,
+#recommendationListContainerV2Passive .user-recommendation-list--title {
+    display: block;
+    text-transform: none;
+}
+
+.user-recommendation-list.in-map {
+    width: 100%;
+}
+
+.user-recommendation-list {
+    padding-right: 0;
+}
+
+.user-recommendation-list--item-skeleton-block {
+    background: linear-gradient(90deg, #eeeeee 0%, #f5f5f5 50%, #eeeeee 100%);
+    background-size: 200% 100%;
+    animation: user-recommendation-skeleton-shimmer 1.4s ease-in-out infinite;
+    border-radius: 2px;
+    color: transparent;
+    min-height: 14px;
+    pointer-events: none;
+}
+
+@keyframes user-recommendation-skeleton-shimmer {
+    0%   { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="17px" height="17px" viewBox="0 0 17 17" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>room</title>
+    <g id="room" stroke="none" fill="none" transform="translate(1, 1)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1">
+        <polyline id="Line" stroke="#979797" points="15 3.44585859 15 3.26775764e-14 3.27290278e-13 3.22726164e-14 3.27290278e-13 7.72730717 0 15.4055944 15 15.4055944 15 7.72730717 9.03902024 7.72730717"></polyline>
+        <polyline id="Line-2" stroke="#979797" points="-1.90204198e-16 7.64901989 5.60049761 7.64901989 5.60049761 3.16453283"></polyline>
+        <line x1="8" y1="15.2490199" x2="8" y2="11.2490199" id="Line-3" stroke="#979797"></line>
+    </g>
+</svg>

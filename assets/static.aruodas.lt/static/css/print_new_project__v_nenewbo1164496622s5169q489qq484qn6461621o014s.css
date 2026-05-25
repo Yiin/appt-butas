@@ -1,0 +1,69 @@
+.img-next, .banner-ads, .interior-thumb-arrow {
+    display: none;
+}
+
+.project-item-popup {
+    position: static;
+    background: #fff;
+    overflow: visible !important;
+    display:inline-block;
+    position: static;
+}
+
+.project-popup-content {
+    margin-left:0;
+    border:0;
+    overflow: visible !important;
+    display:inline-block;
+    position: static;
+}
+
+body {
+    overflow: visible !important;
+}
+
+* {
+    overflow: visible !important;
+}
+
+.user-content {
+    display: block !important;
+}
+
+.projects-popup-description {
+    display: block;
+}
+
+.projects-popup__developer__wrapper {
+    display: block;
+}
+
+.project-content-wrapper.texts {
+    page-break-after: always !important;
+    display: block;
+}
+
+.project__contacts__wrapper {
+    display: block;
+}
+
+.action-bar-advert--sticky,
+.action-bar-advert,
+.action-bar-advert-map--sticky,
+.action-bar-advert-map,
+.project-action-bar-map,
+.action-bar {
+    display: none !important;
+    visibility: hidden !important;
+    position: relative !important;
+}
+
+.project-of-the-month__inside__wrapper:after {
+    display: none !important;
+}
+
+.statistics-print-helper {
+    page-break-after: always;
+    display: block;
+}
+

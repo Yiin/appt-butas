@@ -1,0 +1,24 @@
+.p-a { position:absolute; }
+.p-r { position:relative; }
+
+.s-12 { font-size:12px; }
+.s-14 { font-size:14px; }
+.s-16 { font-size:16px; }
+
+.mt-10 { margin-top: 10px; }
+.mt-20 { margin-top: 20px; }
+.ml-10 { margin-left: 10px; }
+.ml-20 { margin-left: 20px; }
+.mr-10 { margin-right: 10px; }
+.mr-20 { margin-right: 20px; }
+.mb-10 { margin-bottom: 10px; }
+.mb-20 { margin-bottom: 20px; }
+
+.aruodas-red { color:#D9111B; }
+
+.d-b  { display:block; }
+.d-ib { display:inline-block; }
+.d-n  { display:none; }
+
+.va-m { vertical-align: middle; }
+

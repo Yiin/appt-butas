@@ -1,0 +1,225 @@
+/* 
+    Document   : ie7_fix
+    Created on : 2012-09-26, 15.51.43
+    Author     : user
+    Description:
+        Fixes for ie7 and below
+*/
+
+.digil_l, .foot-info, .foot-logo, .main-menu, .sub-menu, .menu-lang, .icon-u-stat,.text-stats,.graph-stats,
+.personal-menu-item-a, .personal-menu-item-a-lang,.city-strip,.box-right,.lb-type1,
+.filter-col-1, .filter-col-2, .filter-col-3, .filter-col-4, .filter-col-saved,
+.col-group-1, .col-group-2, .filter-col-5, .filter-col-6, .filter-col-7, .main-content, .fb-like,
+.box-saved-tabs li, .tooltip-img, .tooltip-row, .icon-user, .icon-u-list, .interior_button_outer,
+.icon-u-money, .icon-u-mail, .icon-u-save,.just-box,.box-info,.box-desc,.tooltip-register-login,
+.icon-u-hart, .icon-u-on, .icon-u-edit, .icon-u-down, .icon-u-up, .icon-u-close, .bt-back, .bt-next,
+.img-container, .filter-col, .box-filter-info,.icon_house1, .icon_house2, .icon_house, .icon_house, .icon_house
+, .icon_house, .icon_house, .icon_house, .icon_house, .icon_house,.icon-down, .icon-up,.bt-list-menu-active,
+.icon-u-left, .icon-u-back, .icon-u-next, .icon-u-print, .icon-u-block, .obj-thumb,
+.icon-cont-phone, .icon-cont-mail, .icon-cont-home, .list-whitespace, .my-item-price, .my-item-interest, .my-item-interest div {
+	display:inline-block;
+	zoom:1;
+	*display:inline;
+}
+
+.foot-partners, .footer-big #ourSites, .not-filter, .not-subscribe, .inline-div, .inline-fb-like-popup, .inline-g-plusone-popup
+, .inline-fb-like, .inline-g-plusone, .interior-image-border, .interior-list .box-link, .interior-thumb-arrow,
+.intr-img-list a, .intr-img-cont, .obj-stats, .obj-stats dl, .lb-input-loan, .lb-select-loan, .lb-span-loan,
+.obj-right-side, .obj-left-side, .info-ikona, .interior-main-content, .interior-right-menu, .crums-sepparator,.box-right,
+.top-crumbs-cont, .crumb-short, .banner-loan, .plan-option, .option-price, .option-discount, .payment-bank-option,
+.user-menu, .user-menu li, .user-ads-list-header label, .text-ordered, .icon-list-grid-on, .icon-list-grid-off,
+.icon-list-rows-on, .icon-list-rows-off, .user-personal-menu, .img-usefull, .icon-superstar,
+.label-part ,.field-part, .field-lang-tabs li, .field-lang-tabs-rich li, .input-img-item, .input-img-empty,
+.mv_left, .mv_right, .rt_left, .rt_right, .del_photo, .upload-progress, .icon-skelbiu-on, .icon-u-skelbiu {
+    display:inline-block;
+    zoom:1;
+    *display:inline;
+}
+
+.project-list-item, .project-logo, .project-popup-logo, .project-popup-title, .project-popup-contacts,
+.project-popup-contacts dt, .project-popup-contacts dd, .col-service-name, .plan-col, .pp_price, .pp-order-form select,
+.pp-order-form label, .check-unticked, .service-info-icon, .service-info-icon p, .user-account-menu li, .fill-bank, .fill-sms,
+.fill-container-part-right, .fill-container-part-left, .fill-fields-part-left, .fill-fields-part-right, .fill-sms-code span
+,.tooltip_first_step, .sticky-message div{
+	display:inline-block;
+	zoom:1;
+	*display:inline;
+}
+
+.icon-find, .icon-book, .icon-person, .icon-star, .icon-list,
+.digil_c, .icon-user, .project-img-thumbs a, .obj-breadcrums div, .crumbs-itemscope {
+	display:none;
+}
+
+.content {
+	margin-bottom:150px;
+	padding-bottom: 0;
+}
+
+.personal-menu {
+	margin-top: -40px;
+}
+.sub-menu {
+	float:left;
+}
+.sub-menu {
+	padding:0;
+	margin:12px 0 0 0;
+	line-height: 22px;
+}
+.box-saved-tabs {
+	padding:0;margin:0;
+}
+.box-saved-tabs li {
+	line-height: 22px;
+	height: 22px;
+}
+.box-saved-tabs .sel {
+	margin-bottom: -4px;
+}
+.menu-lang {
+	margin-left:0;
+	margin:0;
+	padding: 0;
+}
+.user-menu-div-4, .reg-menu-div-4 {
+	padding-top: 6px;
+}
+
+.menu-user li {
+	padding-left:8px;
+}
+.menu-lang li {
+	margin:0;
+	padding:6px 6px 6px 0 ;
+}
+.personal-menu-item-a-lang {
+	width:60px;
+}
+.login-input {
+	margin: 0;
+	padding:0;
+}
+.login-button {
+
+	padding:0;
+}
+.login-form {
+	height:128px;
+}
+
+.filter-col-2 {
+	width:235px;
+}
+
+.filter-col-2 input {
+	height:15px;
+	width:61px;
+}
+
+.login-input {
+	width: 158px;
+	height: 23px;
+	line-height: 23px;
+}
+
+.login-form label {
+	line-height: 20px;
+	width:92px;
+}
+
+.recomended-boxes {
+	width:664px;
+}
+
+.just-box {
+	/*width:213px;*/
+}
+
+/*.box-img {
+    height: expression( this.scrollHeight > 99 ? "99px" : "auto" ); /* sets max-height for IE ;
+}*/
+/*.box-desc {
+	width:105px;
+	margin-left:2px;
+}
+
+.box-cat, .box-price {
+	padding:0 0 0 7px;margin:0;
+	line-height: 14px;
+	margin-top: -2px;
+}
+.box-price {
+	font-size: 14px;
+	font-weight: bold;
+	color:#c00;
+}*/
+
+.box-title {
+    zoom:1;
+    width:192px;
+}
+
+.box-price{
+    zoom:1;
+}
+
+.box-desc {
+    zoom:1;
+    width:192px;
+}
+
+.box-link:hover {
+
+    text-decoration: none;
+}
+
+.box-link:hover .just-box {
+    border:1px solid #999;
+}
+
+.footer-strip {
+	height: 70px;
+}
+
+.lb_in input, .lb_sel select, .input-field, .photo_upload input {
+	height:22px;
+}
+
+.col-group-1 .filter-button {
+    /*margin-top: -16px;
+    margin-left:208px;*/
+    float:right;
+}
+
+
+.hide-details {
+    display: none;
+}
+label.hide, .hide {display:none}
+label.hide, .hide {display:none}
+
+.img-popup {
+background: transparent url(../img/transparent_img.png) no-repeat top left;
+}
+
+.interior-fancybox-link {
+	top: 0px;
+}
+
+.list-search {
+	width:684px;
+}
+
+.personal-menu, .header-main-menu {
+	z-index: 9999;
+}
+
+.field-part {
+	width:600px;
+}
+
+
+.input-img-item {
+	text-align: left;
+}

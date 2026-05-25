@@ -1,0 +1,3137 @@
+@font-face {
+    font-family: "Apercu Pro";
+    src: url("../fonts/apercu/0406c39d71726a4efe1134bf8e3feb71.eot");
+    src: url("../fonts/apercu/0406c39d71726a4efe1134bf8e3feb71.eot") format("embedded-opentype"),
+    url("../fonts/apercu/0406c39d71726a4efe1134bf8e3feb71.woff2") format("woff2"),
+    url("../fonts/apercu/0406c39d71726a4efe1134bf8e3feb71.woff") format("woff"),
+    url("../fonts/Apercu_Pro.svg") format("svg");
+}
+
+.open-door-register-wrapper .popup-content:before {
+    display:none;
+}
+
+.list-remember {
+    position: relative;
+    padding-top: 16px!important;
+}
+
+.open-door-wrapper {
+    position: absolute;
+    bottom: 17px;
+    right: 10px;
+    width: 400px;
+    text-align: right;
+}
+
+.open-door-wrapper.mobile {
+    bottom: 0;
+    left: -5px;
+    right: auto;
+    width: auto;
+    z-index: 5;
+    text-align: left;
+}
+
+.open-door-wrapper.mobile.saved .open-door-text,
+.open-door-wrapper.mobile.smooth-door .open-door-text {
+    width: 129px;
+}
+
+.open-door-wrapper.mobile.smooth-door .open-door-text {
+    text-align: center;
+    padding-left: 35px;
+}
+
+.saved.list-search .open-door-wrapper.mobile.smooth-door .open-door-text {
+    width: 179px;
+}
+
+.open-door-wrapper.mobile.smooth-door .open-door-text:first-letter {
+    text-transform: capitalize;
+}
+
+.open-door-wrapper.mobile.smooth-door .open-door-icon {
+    border-radius: 18px;
+    width: 22px;
+    height: 22px;
+    left: 5px;
+    top: 1px;
+    background-size: 20px 20px;
+    border-width: 1px;
+}
+
+.open-door-wrapper.mobile.saved.mobile-saved {
+    bottom: auto;
+    top: 90px;
+    cursor: pointer;
+}
+
+.open-door-wrapper.mobile.saved.mobile-saved .open-door-text {
+    width: 129px;
+}
+
+.open-door-wrapper.broker-list-row {
+    bottom: 12px;
+}
+
+.open-door-wrapper .first-line {
+    font-size: 12px;
+    line-height: 20px;
+    color: #666;
+}
+
+.open-door-container div {
+    display: inline-block;
+}
+
+.open-door-container {
+    color: #fff;
+    height: 22px;
+    line-height: 22px;
+}
+
+.open-door-outer-wrapper .open-door-icon {
+    background: url('../svg/open_door/door_green.svg') center center no-repeat;
+    vertical-align: bottom;
+    border: 2px solid #fff;
+    position: absolute;
+    top: -6px;
+    z-index: 3;
+}
+
+.open-door-outer-wrapper.registered .open-door-icon {
+    background: url('../svg/open_door/2_jau%20_uzsiregistravote.svg') center center no-repeat;
+    background-size: 28px 28px;
+}
+
+.open-door-wrapper .open-door-icon {
+    border-radius: 14px;
+    width: 30px;
+    height: 30px;
+    left: -25px;
+    top: -4px;
+    background-size: 28px 28px;
+}
+
+.open-door-outer-wrapper .open-door-text {
+    background: #00c200;
+    padding: 0 10px;
+    position: relative;
+}
+
+.open-door-outer-wrapper.broker-fotos {
+    position: relative;
+}
+
+.open-door-outer-wrapper.broker-fotos .open-door-text {
+    font-size: 12px;
+}
+
+/* full-width open-door style */
+/*.open-door-outer-wrapper.broker-fotos .open-door-wrapper{*/
+/*    right:0;*/
+/*    bottom:0;*/
+/*    width: calc(100% + 5px);*/
+/*}*/
+
+/*.open-door-outer-wrapper.broker-fotos .open-door-container {*/
+/*    display:flex;*/
+/*    text-align:center;*/
+/*    overflow:hidden;*/
+/*}*/
+
+/*.open-door-outer-wrapper.broker-fotos .open-door-container .register {*/
+/*    flex-grow: 5;*/
+/*}*/
+
+/*.open-door-outer-wrapper.broker-fotos .open-door-container .open-door-text {*/
+/*    flex-grow: 1;*/
+/*    overflow: hidden;*/
+/*}*/
+
+/*.open-door-outer-wrapper.broker-fotos .open-door-container .open-door-text:after {*/
+/*    content: none;*/
+/*}*/
+
+/*.open-door-outer-wrapper.broker-fotos .open-door-container .triangle:after {*/
+/*    width: 0;*/
+/*    height: 0;*/
+/*    border-style: solid;*/
+/*    border-width: 22px 10px 0 0;*/
+/*    border-color: #00c200 transparent transparent transparent;*/
+/*    position: absolute;*/
+/*    z-index: 2;*/
+/*    content: '';*/
+/*}*/
+
+.open-door-outer-wrapper.registered .open-door-container .triangle:after {
+    background: #cecece;
+    border-color: #797979 transparent transparent transparent;
+}
+
+.open-door-outer-wrapper.registered .open-door-text {
+    background: #797979;
+}
+
+.open-door-container .open-door-text:after {
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 22px 10px 0 0;
+    border-color: #00c200 transparent transparent transparent;
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    right: -10px;
+    content: '';
+}
+
+.open-door-outer-wrapper.registered .open-door-text:after  {
+    border-color: #797979 transparent transparent transparent;
+}
+
+.open-door-container .register {
+    background: #ff0000;
+    padding: 0 5px 0 13px;
+    width: 26px;
+}
+
+.open-door-outer-wrapper.registered .open-door-container .register {
+    background: #cecece;
+}
+
+.hook {
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 5px 5px 0 0;
+    border-color: transparent #017901 transparent transparent;
+    position: absolute;
+    z-index: 2;
+    top: -5px;
+    left: 0;
+    content: '';
+}
+
+.open-door-container-mobile-advert {
+    display: inline-block;
+    border: 2px solid #00c200;
+    /*width: 100%;*/
+    max-width: 315px;
+    border-radius: 5px 0 0 5px;
+    margin: 4px 0;
+    font-size: 14px;
+    background: #00c200;
+    color: #fff !important;
+    line-height: 38px;
+    white-space: nowrap;
+    position: relative;
+    padding-left: 60px;
+    padding-right: 60px;
+    height: 42px;
+    /*overflow: hidden;*/
+}
+
+.open-door-container-mobile-advert.registered {
+    background: #797979;
+    border: 2px solid #797979;
+}
+
+.open-door-container-mobile-advert div {
+    display: inline-block;
+}
+
+.open-door-container-mobile-advert .open-door-text .open-door-text__new  {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.open-door-container-mobile-advert .open-door-text .open-door-promo__new  {
+    font-size: 14px;
+    font-weight: normal;
+    margin-left: 0;
+}
+
+.open-door-container-mobile-advert .open-door-text {
+    font-weight: bold;
+    line-height: normal;
+    vertical-align: top;
+}
+
+.open-door-container-mobile-advert .open-door-icon {
+    background: url('../svg/open_door/door_green.svg') center center no-repeat;
+    vertical-align: bottom;
+    border: 2px solid #fff;
+    position: absolute;
+    top: -4px;
+    left: 5px;
+    z-index: 2;
+}
+
+.open-door-container-full-advert {
+    position: relative;
+    margin: 20px 0;
+    display: inline-block;
+    width: 100%;
+}
+
+.open-door-container-inner {
+    overflow: hidden;
+}
+
+.open-door-registrations {
+    color: #333;
+    font-size: 13px;
+    text-align: right;
+}
+
+.open-door-container-full-advert.map {
+    height: 68px;
+}
+
+.open-door-container-full-advert .left-side {
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+    width: calc(100% - 210px);
+}
+
+.open-door-icon {
+    background-size: 42px 42px;
+    width: 46px;
+    height: 46px;
+    border-radius: 23px;
+    border: 2px solid #fff;
+}
+
+.open-door-container-full-advert .open-door-text {
+    height: 35px;
+    color: #fff;
+    padding: 0 20px 0 75px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+}
+
+.open-door-container-full-advert .open-door-text:after {
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 35px 23px 0 0;
+    border-color: #00c200 transparent transparent transparent;
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    right: -22.5px;
+    content: '';
+}
+
+.open-door-container-mobile-advert:after {
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 42.5px 23px 0 0;
+    border-color: #00c200 transparent transparent transparent;
+    position: absolute;
+    z-index: 2;
+    top: -2px;
+    right: -24.5px;
+    content: '';
+}
+
+.open-door-container-full-advert .promo-text-full {
+    font-size: 13px;
+    color: #333;
+    text-align: left;
+    z-index: 2;
+    position: relative;
+    padding-left: 58px;
+}
+
+.open-door-container-full-advert.project-new .promo-text-full {
+    text-align: right;
+}
+
+.open-door-outer-wrapper .register_full {
+    display: inline-block;
+    height: 95px;
+    line-height: 95px;
+    /*width: 300px;*/
+    vertical-align: top;
+    position: relative;
+    text-align: center;
+}
+
+.open-door-outer-wrapper .register_full.project:after {
+    display: none;
+}
+
+.open-door-container-mobile-project .register_full {
+    background: none;
+}
+
+.open-door-container-mobile-project .promo-text-full {
+    padding-bottom: 5px;
+}
+
+.open-door-outer-wrapper .register_full .register {
+    line-height: normal;
+    display: inline-block;
+    vertical-align: middle;
+    background: #ff0000;
+    color: #fff;
+    padding: 10px 20px;
+    margin-left: 38px;
+    position: relative;
+    z-index: 2;
+    border-radius: 4px;
+}
+
+.open-door-outer-wrapper .register_full .register.registered {
+    background: #797979;
+}
+
+.open-door-container-full-advert.project .left-side {
+    width: 592px;
+    height: 68px;
+    z-index: 3;
+}
+
+.open-door-container-full-advert.project .register_full {
+    width: 412px;
+    height: 68px;
+    line-height: 68px;
+}
+
+.open-door-container-full-advert.project .open-door-text {
+    width: 592px;
+}
+
+.open-door-outer-wrapper .show-map-line-inner {
+    border: 1px solid #d1d1d1;
+    background: rgba(255, 255, 255, 0.5);
+    margin-left: 60px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    border-radius: 5px;
+    height: 42px;
+    z-index: 2;
+    width: 275px;
+    cursor: pointer;
+    display: inline-block;
+    vertical-align: middle;
+    text-align: left;
+    line-height: 48px;
+    position: relative;
+    opacity: 1;
+}
+
+.open-door-outer-wrapper .show-map-line-inner .pointer {
+    background: url(../svg/object/icon_map_pin.svg) center center no-repeat;
+    height: 34px;
+    line-height: 34px;
+    width: 60px;
+    background-size: 20px;
+    border-right: 1px solid #e8e8e8;
+    display: inline-block;
+    vertical-align: top;
+    margin-top: 2px;
+}
+
+.open-door-outer-wrapper .show-map-line-inner .label {
+    color: #D9111B;
+    display: inline-block;
+    line-height: 38px;
+    height: 38px;
+    margin: 0 20px;
+    vertical-align: top;
+}
+
+
+.open-door-wrapper.project {
+    left: -6px;
+    top: 274px;
+    text-align: left;
+    bottom: unset;
+}
+
+.open-door-wrapper.project .open-door-container {
+    height: 25px;
+    line-height: 25px;
+}
+
+.open-door-wrapper.project  .open-door-icon {
+    background-size: 42px 42px;
+    width: 46px;
+    height: 46px;
+    border-radius: 23px;
+    border: 4px solid #fff;
+    left: 10px;
+    top: -10px;
+}
+
+.open-door-container-full-advert.project-new  .open-door-icon {
+    margin-left: 15px;
+    background-size: 42px 42px;
+}
+
+.open-door-wrapper.project  .open-door-text {
+    padding-left: 70px;
+}
+
+.open-door-wrapper.project  .open-door-text:after {
+    border-width: 25px 13px 0 0;
+    right: -12.5px
+}
+
+.open-door-container-mobile-project {
+    max-width: 100%;
+    position: relative;
+}
+
+.open-door-container-mobile-project .open-door-icon {
+    width: 40px;
+    height: 40px;
+    background-size: 36px;
+    border-radius: 20px;
+    top: -8px;
+    left: 8px;
+}
+
+.open-door-container-mobile-project .left-side {
+    position: relative;
+    z-index: 2;
+}
+
+.open-door-container-mobile-project {
+    padding-top: 10px;
+}
+
+.open-door-container-mobile-project .open-door-text {
+    color: #fff;
+    height: 25px;
+    line-height: 25px;
+    padding-left: 60px;
+    font-size: 18px;
+}
+
+.open-door-container-mobile-project .promo-text-full {
+    color: #000;
+    font-size: 16px;
+    text-align: center;
+    padding: 15px 31px;
+    white-space: initial;
+}
+
+.open-door-container-mobile-project .register_full {
+    height: auto;
+    line-height: normal;
+    width: 100%;
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.open-door-container-mobile-project .show-map-line-inner {
+    margin: auto;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+}
+
+.open-door-wrapper.project-mobile {
+    left: -6px;
+    bottom: 94px;
+    text-align: left;
+}
+
+.open-door-wrapper.project-mobile  .open-door-icon {
+    width: 32px;
+    height: 32px;
+    background-size: 30px 30px;
+    border-radius: 15px;
+    left: 18px;
+    top: -5px;
+}
+
+.open-door-wrapper.project-mobile  .open-door-text {
+    padding-left: 60px;
+}
+
+.open-door-wrapper.project-mobile  .open-door-text:after {
+    border-width: 22px 13px 0 0;
+    right: -12.5px
+}
+
+.open-door-container.map-list {
+    position: absolute;
+    bottom: 8px;
+    left: 151px;
+    background: transparent;
+}
+
+.open-door-container.map-list.project {
+    position: absolute;
+    bottom: 8px;
+    left: -1px;
+}
+
+.open-door-container.map-list.project .open-door-icon {
+    top: 15px;
+}
+
+.open-door-container.map-list.not-registered {
+    position: absolute;
+    bottom: -1px;
+    left: 22px;
+}
+
+.open-door-container.map-list .open-door-icon {
+    width: 32px;
+    height: 32px;
+    background-size: 30px 30px;
+    border-radius: 15px;
+    top: -5px;
+    left: 8px;
+}
+
+.open-door-container.map-list .open-door-text {
+    color: #fff;
+    height: 18px;
+    line-height: 18px;
+    padding-left: 50px;
+}
+
+.open-door-container.map-list  .open-door-text:after {
+    border-width: 18px 13px 0 0;
+    right: -12.5px
+}
+
+.open-door-container-full-advert .left-side.no-shaddow:after {
+    display: none;
+}
+
+.open-door-container-full-advert .register_bottom {
+    background: #ff0000;
+    padding: 0 5px 0 13px;
+    display: inline-block;
+    font-size: 15px;
+    height: 27px;
+    line-height: 27px;
+    top: 10px;
+    position: absolute;
+    padding-left: 30px;
+    padding-right: 10px;
+}
+
+.open-door-container-full-advert .register_bottom.registered {
+    background: #cfcfcf;
+}
+
+.open-door-outer-wrapper a {
+    color: #fff;
+}
+
+.open-door-container-full-advert.bottom {
+    padding-right: 30px;
+}
+
+.open-door-container-full-advert.bottom .left-side {
+    width: auto;
+    height: auto;
+    padding-top: 0;
+}
+
+.open-door-container-full-advert.bottom .open-door-text {
+    font-size: 18px;
+    height: 27px;
+    line-height: 27px;
+    width: auto;
+    top: 10px;
+}
+
+.open-door-container-full-advert.bottom .open-door-text:after {
+    border-width: 27px 23px 0 0;
+}
+
+.open-door-container-full-advert.bottom .promo-text-full {
+    text-align: left;
+    padding: 5px 5px 0 56px;
+}
+
+.open-door-outer-wrapper .register_full.project {
+    min-width: 210px;
+    font-size: 16px;
+    font-weight: bold;
+    background: #ff0000;
+    padding: 0 21px 0 25px;
+    display: inline-block;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 0 5px 5px 0;
+}
+
+.open-door-outer-wrapper .register_full.project.registered,
+.open-door-outer-wrapper .register_full.mobile.registered
+{
+    background: #cecece;
+}
+
+.open-door-register-wrapper .popup-header, .open-door-participants-wrapper .popup-header {
+    height: 60px;
+    border-bottom: 1px solid #d9e0e0;
+    background: #fff;
+    color: #666;
+    position: relative;
+    text-indent: 20px;
+}
+
+.open-door-register-wrapper {
+    background: #f1f4f4;
+    width: 700px;
+    min-width: 700px;
+    height: 445px;
+    height: auto;
+}
+
+.open-door-register-wrapper.full {
+    height: auto;
+}
+
+.open-door-register-wrapper.not-registered {
+    width: 650px;
+    background: none;
+}
+
+.open-door-register-wrapper.thankyou {
+    height: auto;
+}
+
+.open-door-register-wrapper .popup-header .header {
+    font-size: 18px;
+    line-height: 60px;
+    padding-left: 45px;
+}
+
+.open-door-register-wrapper .icon {
+    background: url('../svg/open_door/door_green.svg') center center no-repeat;
+    vertical-align: bottom;
+    border: 2px solid #fff;
+    position: absolute;
+    z-index: 3;
+    height: 40px;
+    width: 40px;
+    top: 50%;
+    left: 15px;
+    transform: translate(0, -50%);
+    -webkit-transform: translate(0, -50%);
+}
+
+.open-door-register-wrapper .popup-content {
+    background: #f1f4f4;
+    padding: 17px 30px;
+    width: 100%;
+    line-height: normal;
+}
+
+.open-door-register-wrapper.desktop .popup-content {
+    padding: 16px 32px;
+}
+
+.open-door-register-wrapper .popup-content.not-registered {
+    padding: 10px;
+    background: none;
+}
+
+.open-door-register-wrapper .popup-content .row {
+    margin-bottom: 15px;
+    font-size: 0;
+}
+
+
+.open-door-register-wrapper.desktop .popup-content .row {
+    margin-bottom: 12px;
+}
+
+.open-door-register-wrapper .popup-content .row:last-child {
+    margin-bottom: 5px;
+}
+
+.open-door-register-wrapper .popup-content label {
+    display: block;
+    line-height: 12px;
+    color: #666;
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.open-door-register-wrapper.desktop .popup-content label {
+    margin-bottom: 4px;
+}
+
+.open-door-register-wrapper .popup-content label.person-children {
+    display: inline-block;
+    /*margin-left: 22px;*/
+    white-space: normal;
+}
+
+.open-door-register-wrapper.desktop label.person-children {
+    display: inline-flex;
+    align-items: center;
+    top: 2px;
+    vertical-align: baseline;
+    position: relative;
+    margin-left: 10px;
+}
+
+.person-children-text {
+    width: 50px;
+    display: inline-block;
+}
+
+.open-door-register-wrapper.desktop .person-children-text {
+    vertical-align: middle;
+    width:100px;
+    height: 19px;
+    line-height: 19px;
+    display: inline-block;
+    align-self: center;
+    position: relative;
+    top: 1px;
+}
+
+.open-door-register-wrapper.desktop .popup-content label.person-children {
+    margin-left: 16px;
+}
+
+.open-door-register-wrapper .popup-content label.person-check {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #d9e0e0;
+    background: #fff;
+    line-height: 40px;
+    text-align: center;
+    font-size: 15px;
+    cursor: pointer;
+    border-left: none;
+}
+
+.open-door-register-wrapper .popup-content label.person-check:nth-of-type(6) {
+    margin-right: 22px;
+}
+
+.open-door-register-wrapper.desktop .popup-content label.person-check:nth-of-type(6) {
+    margin-right: 0;
+}
+
+.open-door-register-wrapper.desktop .popup-content label.person-check {
+    width: 30px;
+    height: 28px;
+    line-height: 28px;
+    margin-bottom: 0;
+}
+
+.open-door-register-wrapper .popup-content label.person-check:nth-of-type(2) {
+    border-left: 1px solid #d9e0e0;
+}
+
+.row.persons {
+    font-size: 0;
+    /*white-space: nowrap;*/
+}
+
+.open-door-register-wrapper .popup-content input[type=radio]:checked + label.person-check {
+    background: #00C200;
+    color: #fff;
+}
+
+.open-door-register-wrapper .popup-content input[type=text],
+.open-door-register-wrapper .popup-content select,
+.open-door-register-wrapper .popup-content input.register-input
+{
+    width: 100%;
+    height: 28px;
+    line-height: 28px;
+    border: 1px solid #d9e0e0;
+    font-size: 14px;
+    color: #333;
+}
+
+.open-door-register-wrapper .popup-content select.register-input option {
+    line-height: 28px;
+    cursor: pointer;
+}
+
+.open-door-register-wrapper .popup-content textarea{
+    width: 100%;
+    height: 60px;
+    resize: none;
+    border: 1px solid #d9e0e0;
+}
+
+.open-door-register-wrapper.desktop .popup-content textarea
+{
+    height: 44px;
+}
+
+.open-door-register-wrapper.mobile .popup-content textarea{
+    width: 100%;
+}
+
+.open-door-register-wrapper .popup-content input[type=radio],
+.open-door-register-wrapper .popup-content input[type=checkbox] {
+    display: none;
+}
+
+.open-door-register-wrapper .popup-content label span {
+    position: relative;
+    width: 19px;
+    height: 19px;
+    border: 1px solid #d9e0e0;
+    vertical-align: text-bottom;
+    background: #fff;
+    display: inline-block;
+    margin-right: 5px;
+    top: 2px;
+}
+
+.open-door-register-wrapper.desktop .popup-content label span {
+    top: 0px;
+    width: 15px;
+    height: 15px;
+}
+
+.open-door-register-wrapper .popup-content label span:after {
+    content: '';
+    display: none;
+    position: absolute;
+    width: 10px;
+    height: 6px;
+    background: transparent;
+    top: 1px;
+    left: 1px;
+    border: 2px solid #fff;
+    border-top: none;
+    border-right: none;
+    -webkit-transform: rotate(-45deg);
+    -moz-transform: rotate(-45deg);
+    -o-transform: rotate(-45deg);
+    -ms-transform: rotate(-45deg);
+    transform: rotate(-45deg);
+}
+
+.open-door-register-wrapper .popup-content input[type=checkbox]:checked + label span {
+    background: #00C200;
+    border-color: #00C200;
+}
+
+.open-door-register-wrapper .popup-content input[type=checkbox]:checked + label span:after {
+    display: inline-block;
+}
+
+.submit-registration {
+    background: #00C200;
+    color: #fff;
+    padding: 8px 20px;
+    border: none;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    border-radius: 4px;
+    font-size: 16px;
+    -webkit-appearance: none;
+}
+
+.open-door-register-wrapper .submit-registration {
+    padding: 11px 20px;
+    font-weight: bold;
+    min-width: 160px;
+}
+
+.open-door-register-wrapper.desktop .submit-registration {
+    margin-bottom: 11px;
+}
+
+.submit-registration.inactive,
+.open-door-participants-wrapper.cancelling .submit-registration {
+    background: #999;
+    pointer-events: none;
+}
+
+#fancybox-wrap * {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.submit-registration.sticky {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.submit-registration:hover {
+    box-shadow: 0 0 1px 1px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+.open-door-register-wrapper .popup-content input.error {
+    background: #facdcd;
+    border: 1px solid #ff8887;
+}
+
+.registration-success {
+    line-height: normal;
+    margin: 25px 0 22px 0;
+    text-align: center;
+}
+
+.registration-success .success {
+    color: #333333;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 20px;
+    text-align: center;
+}
+
+.open-door__success__check {
+    background: url(../svg/open_door/check.svg) center center no-repeat;
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    margin: 0 auto;
+    margin-top: 25px;
+}
+
+.open-door-register-wrapper .project-name,
+.open-door-register-wrapper .filled_header {
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.open-door-register-wrapper.desktop .project-name {
+    margin-bottom: 8px;
+}
+
+.open-door-register-wrapper .filled_header {
+    margin-bottom: 15px
+}
+
+.open-door-register-wrapper .filled_subheader {
+    color: #666666;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.open-door-register-wrapper  .place-time {
+    font-size: 12px;
+    color: #666;
+    line-height: 16px;
+    padding-bottom: 20px;
+    border-bottom:  1px solid #D9E0E0;
+}
+
+.open-door-register-wrapper.desktop  .place-time {
+    padding-bottom: 16px;
+}
+
+.place-time-row {
+    line-height: 20px;
+    height: 20px;
+    display: flex;
+    color: #333;
+}
+
+.place-time-row:nth-child(2) {
+    margin-top: 10px;
+}
+
+.place-time.first.full {
+    display: flex;
+    align-items: center;
+}
+
+.place-time.first.full .place-time-row {
+    width: 49%;
+}
+
+.place-time.first.full .place-time-row:nth-child(2) {
+    margin-top: 0;
+}
+
+.open-door-register-wrapper  .place-time.first {
+    margin-bottom: 15px;
+}
+
+.open-door-register-wrapper.desktop .place-time.first {
+    margin-bottom: 15px;
+}
+
+.open-door-register-wrapper  .place-time span {
+    font-weight: bold;
+    text-transform: uppercase;
+    line-height: normal;
+}
+
+.open-door-register-wrapper .place-icon {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background: url(../svg/open_door/vieta.svg) center center no-repeat;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.open-door-register-wrapper .time-icon {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background: url(../svg/open_door/laikas.svg) center center no-repeat;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.popup-content .description {
+    line-height: 20px;
+    margin-bottom: 20px;
+}
+
+.popup-content .description span {
+    background: url('../svg/open_door/checked_red.svg') center center no-repeat;
+    height: 20px;
+    width: 20px;
+    display: inline-block;
+}
+
+.not-registered-wrapper {
+    margin-bottom: 10px;
+}
+
+.not-registered-wrapper.mobile {
+    height: auto;
+    overflow-y: hidden;
+    margin-bottom: 44px;
+}
+
+.not-register-row {
+    margin-bottom: 10px;
+    height: 90px;
+}
+
+.open-door-register-wrapper .popup-content .not-register-row label,
+.open-door-register-wrapper .popup-content .not-register-row .checkbox {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.not-register-row .project {
+    display: block;
+    position: relative;
+    background: transparent;
+    padding: 0;
+    height: 82px;
+}
+
+.not-register-row .project-image {
+    display: inline-block;
+    width: 102px;
+}
+
+.not-register-row .project-image img {
+    width: 100%;
+    height: 100%
+}
+
+.not-register-row .project-data {
+    display: flex;
+    position: absolute;
+    left: 129px;
+    top: 0;
+    right: 0;
+    line-height: normal;
+    padding: 5px;
+    border-bottom: 1px solid #e4e4e4;
+    height: 82px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.not-register-row .project-data.full {
+    background: #f1f4f4;
+}
+
+.not-register-row .project-data .data-wrapper {
+    width: 100%;
+    height: 82px;
+    display: inline-block;
+}
+
+.not-register-row .project-data .data-wrapper .title {
+    font-size: 14px;
+    color: #333;
+    text-align: left;
+    margin-top:0;
+}
+
+.not-register-row .project-data .data-wrapper .title a:hover {
+    text-decoration: underline;
+}
+
+.not-register-row .project-data .data-wrapper .subtitle {
+    font-size: 12px;
+    color: #999;
+}
+
+#fancybox-wrap .open-door-register-wrapper * {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+.open-door-register-wrapper .popup-content .not-register-row .checkbox {
+    vertical-align: top;
+    margin-top: 27px;
+}
+
+.open-door-container.map-list.not-registered .hook {
+    top: -3px;
+}
+
+.center {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.result-item-v3 .open-door-wrapper.mobile .open-door-container {
+    line-height: 24px;
+    height: 24px;
+    font-size: 14px;
+}
+
+.open-door-wrapper.mobile .open-door-container {
+    font-size: 12px;
+    line-height: 24px;
+    height: 24px;
+}
+
+.open-door-wrapper.mobile .open-door-container .open-door-text:after {
+    border-width: 24px 10px 0 0;
+}
+
+.open-door-register-wrapper.mobile {
+    width: 100%;
+    height: 100%;
+    min-width: 100%;
+}
+
+.open-door-register-wrapper.mobile .title-bar {
+    position: relative;
+    padding-left: 60px;
+}
+
+.open-door-register-wrapper.mobile .icon-close {
+    margin-top: 6px;
+}
+
+.popup-window-v2 {
+    background: #f1f4f4;
+}
+
+.popup-window-v2--white {
+    background-color: #fff;
+    height: 100%;
+}
+
+.open-door-register-wrapper .popup-content label span.error {
+    display: inline;
+    border: none;
+    height: auto;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    top: 0;
+    color: #ff0000;
+    background: none;
+}
+
+.open-door-iframe-holder {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+}
+
+.popup-content:before {
+    display: none;
+}
+
+.description.open-door {
+    margin-bottom: 0;
+    padding-top: 0;
+    white-space: nowrap;
+}
+
+.open-door-container-mobile-project .register_full {
+    background: none;
+}
+
+.open-door-container-mobile-project .register_full:after {
+    display: none;
+}
+
+.open-door-filter {
+    width: 1030px;
+    margin: auto;
+    height: 50px;
+    line-height: 50px;
+}
+
+.main-content.in-map .open-door-filter {
+    width: 100%;
+}
+
+.open-door-full-header {
+    font-size: 20px;
+    padding-left: 60px;
+    background: url('../svg/open_door/door_green.svg') 10px center no-repeat;
+    display: inline-block;
+}
+
+.open-header-back {
+    border-right: 1px solid #e4e4e4;
+    padding-right: 10px;
+    line-height: 30px;
+    display: inline-block;
+    padding-left: 10px;
+}
+
+.sticky {
+    position: fixed;
+    bottom: 0;
+    left: 0px;
+    z-index: 5;
+    text-align: left;
+    line-height: 64px;
+    width: 100%;
+    white-space: nowrap;
+}
+
+.sticky-wrapper {
+    max-width: 960px;
+    margin: auto;
+    background: rgba(243, 243, 243, 0.93);
+}
+
+.sticky-wrapper a {
+    margin: 0 20px;
+    color: #D9111B;
+}
+
+.main-content.in-map {
+    margin-left: -41px;
+    width: 785px;
+}
+
+.main-content.in-map .open-door-register-wrapper {
+    margin: auto;
+}
+
+.participants-header {
+    color: #333333;
+}
+
+.open-door-participants-wrapper {
+    background: #f1f4f4;
+    width:690px;
+    min-width:690px;
+    height:100%;
+}
+
+.open-door-participants-wrapper.mobile {
+    width: 100%;
+    min-width: auto;
+    height: 100%;
+    white-space: normal;
+}
+
+.participants-address-wrapper {
+    background: #e9f4d2;
+    padding: 0px;
+    line-height: normal;
+    overflow: hidden;
+    display: flex;
+    position: relative;
+    align-items: stretch;
+    justify-content: space-between;
+}
+
+.participants-address-wrapper > div {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.participants-address-wrapper.inactive,
+.open-door-participants-wrapper.cancelling .participants-address-wrapper{
+    background-color: #E9E9E9;
+}
+
+.participants-address-wrapper .icon {
+    background: url('../svg/open_door/door_green.svg') center center no-repeat;
+    vertical-align: top;
+    z-index: 3;
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+}
+
+.open-door-participants__info {
+    display: flex;
+    align-items: center;
+}
+
+.participants-address-wrapper .cancel-separator {
+    flex-grow: 100;
+    text-align: right;
+    margin-left: 5px;
+    align-self: stretch;
+    position: relative;
+}
+
+.participants-address-wrapper .cancel-separator:after {
+    position: absolute;
+    width: 2px;
+    background-color: #F2F2F2;
+    display: block;
+    content: ' ';
+    right: 0px;
+    height: 100%;
+    bottom: 0;
+}
+
+.mobile .participants-address-wrapper .cancel-separator:after {
+    background-color: #fff;
+}
+
+.participants-address-wrapper .cancel-area {
+    text-align: right;
+    /*padding-right: 20px;*/
+    /*padding-left: 20px;*/
+    padding: 9px;
+    align-self: center;
+    cursor: pointer;
+    border: 1px solid #D7D7D7;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    color: #999999;
+    font-size: 12px;
+    margin-right: 30px;
+}
+
+.mobile.open-door-participants-wrapper .cancel-area {
+    border: 1px solid #DDDDDD;
+    border-radius: 3px;
+    /*display: inline-block;*/
+    height: 30px;
+    font-size: 12px;
+    line-height: 28px;
+    color: #999;
+    padding-left: 7px;
+    padding-right: 18px;
+    margin-right: 0;
+}
+
+.mobile.open-door-participants-wrapper .cancel-area .icon-cancel-od {
+    background: url('../svg/open_door/cancel_brighter.svg') center center no-repeat;
+    z-index: 3;
+    display: inline-block;
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+    position: relative;
+    vertical-align: middle;
+    padding-right: 15px;
+    margin-right: 8px;
+}
+
+.mobile .cancel-row {
+    text-align: center;
+    /*background-color: white;*/
+    /*padding: 15px;*/
+    margin-left: 75px;
+    padding-top: 0;
+}
+
+.open-door-participants-wrapper.cancelling .cancel-area {
+    display: none;
+}
+
+.participants-address-wrapper .icon-cancel-od {
+    background: url('../svg/open_door/calendar.svg') center center no-repeat;
+    vertical-align: top;
+    z-index: 3;
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin-right: 10px;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.participants-address-wrapper .icon-cancel-od span {
+    -ms-transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+    left: 50%;
+    position: absolute;
+    bottom: -5px;
+    font-size: 11px;
+    line-height: 12px;
+    color: #666;
+}
+
+.participants-address-wrapper .icon {
+    margin-left: 20px;
+    margin-right: 10px;
+}
+
+.participants-address-wrapper.inactive .icon,
+.open-door-participants-wrapper.cancelling .icon {
+    background: url(../svg/open_door/atviros_durys_atsaukta.svg) center center no-repeat;
+}
+
+.participants-address-wrapper.mobile .address {
+    font-size: 12px;
+}
+.open-door-participants-wrapper .popup-content {
+    padding: 20px;
+}
+
+.open-door-participants-wrapper.mobile .popup-content {
+    padding: 15px 10px 10px 10px;
+}
+
+.open-door-participants-wrapper .title-wrapper {
+    display: inline-block;
+    margin-left: 10px;
+    align-self: center;
+}
+
+.open-door-participants-wrapper .title-wrapper .font20 {
+    font-size: 20px;
+    color: #00C200;
+}
+
+.participants-address-wrapper.inactive .title-wrapper .font20,
+.open-door-participants-wrapper.cancelling .title-wrapper .font20 {
+    color: #999;
+}
+
+.open-door-participants-wrapper.mobile .title-wrapper .font20 {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.open-door-participants-wrapper .registered,
+.open-door-participants-wrapper .registered_zero {
+    font-size: 14px;
+    float: right;
+    line-height: 37px;
+    position: absolute;
+    right: 0;
+}
+
+#fancybox-content .open-door-participants-wrapper .registered,
+#fancybox-content .open-door-participants-wrapper .registered_zero {
+    display: block;
+    width: 650px;
+    position: relative;
+    margin-top: 10px;
+}
+
+#fancybox-content .open-door-participants-wrapper.cancelling .registered,
+#fancybox-content .open-door-participants-wrapper.cancelling .registered_zero,
+#fancybox-content .open-door-participants-wrapper.cancelling .reservation_comment {
+    display: none;
+}
+
+.open-door-participants-wrapper.mobile .registered {
+    position: initial;
+    color: #333333;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 18px;
+}
+
+.open-door-participants-wrapper .registered span {
+    color: #00C200;
+}
+
+.open-door-participants-wrapper .registered {
+    float: right;
+}
+
+.open-door-participants-wrapper.mobile .registered {
+    float: none;
+}
+
+.open-door-participants-wrapper.mobile .registered {
+    line-height: 16px;
+    padding-top: 10px;
+    background-color: white;
+    padding-left: 20px;
+    padding-bottom: 5px;
+}
+
+.open-door-participants-wrapper.mobile .registered_zero {
+    position: relative;
+    line-height: 18px;
+    font-size: 16px;
+    color: #333;
+    padding-left: 20px;
+    padding-top: 10px;
+    font-weight: bold;
+    float: none;
+    background-color: white;
+    padding-bottom: 3px;
+}
+
+.participants-list {
+    max-height: 270px;
+    overflow: auto;
+    background: #fff;
+    border: 1px solid #dee2e2;
+    padding-top: 0px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.mobile .participants-list {
+    margin-top: 0;
+}
+
+.inactive .participants-list {
+    max-height: 260px;
+}
+
+.mobile .participants-list {
+    border: none;
+    overflow: auto;
+    height: 100%;
+    max-height: unset;
+    padding-top: 0px;
+}
+
+.open-door-participants-wrapper ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.open-door-participants-wrapper ul li.participant-row {
+    border-bottom: 1px solid #dee2e2;
+    font-size: 14px;
+    padding: 20px 0px;
+    padding-bottom: 8px;
+}
+
+.participant-row .phone_row, .participant-row .comment, .participant-row .name, .participant-row .phone {
+    user-select: all;
+}
+
+.open-door-participants-wrapper ul li.participant-row.active {
+    padding-bottom: 20px;
+}
+
+.participant-row.canceled {
+    opacity: 0.35;
+}
+
+.open-door-participants-wrapper.mobile ul li.participant-row {
+    background: #fff;
+    /*margin-top: 15px;*/
+    box-sizing: content-box;
+    line-height: 16px;
+}
+
+.open-door-participants-wrapper ul li div {
+    display: inline-block;
+}
+
+.open-door-participants-wrapper ul li div.custom_participant_comment {
+    display: flex;
+}
+
+.participant-row .number {
+    width: 30px;
+}
+
+.participant-row .name {
+    width: 200px;
+    line-height: 16px;
+    vertical-align: top;
+    font-weight: normal;
+}
+
+.participant-row.active .name {
+    font-weight: bold;
+    color: #333;
+}
+
+
+.participant-row .details-col1 {
+    font-weight: bold;
+    display: inline-block;
+    vertical-align: top;
+    width: 40px;
+    line-height: 16px;
+    color: #999;
+}
+
+.mobile .participant-row .details-col1 {
+    width: 50px;
+}
+
+.participant-row.active .details-col1 {
+    color: #333;
+}
+
+.participant-row .details-col2 {
+    vertical-align: top;
+    margin-left: 10px;
+    line-height: 20px;
+}
+
+.open-door-participants-wrapper.mobile .participant-row .details-col2 {
+    width: calc(100% - 54px);
+}
+
+.open-door-participants-wrapper.mobile .participant-row .details-col2 .phone_row {
+    display: block;
+    width: 100%;
+    text-align: left;
+}
+
+.open-door-participants-wrapper.mobile .participant-row .details-col2 .phone_row .phone_button{
+    background-color: #00C700;
+    font-size: 16px;
+    line-height: 18px;
+    padding: 10px;
+    color: #FFFFFF;
+    font-weight: bold;
+    border-radius: 5px;
+    border: 1px solid #00C700;
+    margin-bottom: 10px;
+}
+
+.open-door-participants-wrapper.mobile .participant-row .row2 {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.open-door-participants-wrapper.mobile .participant-row .number {
+    width: auto;
+}
+
+.participant-row .phone {
+    width: 120px;
+    text-align: right;
+    font-weight: bold;
+    height: 16px;
+    line-height: 16px;
+    font-size: 14px;
+    vertical-align: top;
+    color: #333333;
+}
+
+.mobile .participant-row .phone {
+    height: unset;
+}
+
+.open-door-participants-wrapper .clear {
+    display: block;
+}
+
+.open-door-participants-wrapper.mobile .participant-row .phone {
+    float: none;
+    display: inline-block;
+}
+
+.participant-row .people {
+    display: inline-block;
+    line-height: 16px;
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 2px;
+}
+
+.participant-row.active .people {
+    color: #333;
+}
+
+.participant-row .people_details {
+    display: inline-block;
+    line-height: 14px;
+    font-size: 12px;
+    color: #666666;
+    font-weight: normal;
+}
+
+.participant-row .too_short_details {
+    display: block;
+    font-size: 12px;
+    color: #999;
+    margin-top: 5px;
+    line-height: 14px;
+}
+
+.participant-row .people_details.separator {
+    border-left: 1px solid #DDDDDD;
+    margin: 0 7px;
+    width: 1px;
+    height: 10px !important;
+}
+
+.participant-row .details_text1 {
+    line-height: 16px;
+    display: block;
+    width: 100%;
+}
+
+.participant-row.active .details_text1 {
+    color: #333333;
+    font-weight: bold;
+}
+
+.mobile .participant-row .details_text1 {
+    font-size: 16px;
+}
+
+.participant-row .details_text1 {
+    font-weight: normal;
+}
+
+.participant-row .details_text2 {
+    line-height: 16px;
+    color: #666666;
+    display: block;
+}
+
+.participant-row .details {
+    width: 100%;
+    display: flex;
+}
+
+.participant-row .details_text2, .participant-row .details_text2  {
+    display: inline-block;
+}
+
+.participant-row .details_text2 .people {
+    vertical-align: top;
+    font-weight: normal;
+}
+
+.mobile .participant-row .people {
+    font-size: 16px;
+}
+
+.participant-row .time {
+    float: right;
+    margin-left: 10px;
+    min-width: 40px;
+    min-height: 40px;
+}
+
+.participant-row .comment {
+    display: block;
+    width: 100%;
+    font-size: 12px;
+    color: #666666;
+    line-height: 14px;
+    font-style: italic;
+    margin-top: 10px;
+    word-break: break-word;
+}
+
+.mobile .participant-row .comment {
+    font-size: 14px;
+}
+
+.mobile .participant-row .people_details {
+    margin-top: 6px;
+    font-size: 14px;
+}
+
+.open-door-participants-wrapper.mobile .participant-row .phone_row {
+    margin-top: 15px;
+}
+
+.open-door-participants-wrapper.mobile .participant-row .phone {
+    width: auto;
+    background: #D9111B;
+    border-radius: 5px;
+    padding: 0 8px;
+    color: #fff;
+}
+
+.open-door-participants-wrapper.mobile .icon-close {
+    margin-top: 5px;
+}
+
+.open-door-icon.registrations {
+    /*background: url(../svg/open_door/door_green.svg) center center no-repeat;*/
+    /*background-size: 25px !important;*/
+    /*width: 30px;*/
+    /*height: 30px;*/
+    /*border-radius: 10px;*/
+    /*position: static;*/
+    /*display: inline-block;*/
+    /*border: none;*/
+    /*vertical-align: bottom;*/
+    /*margin: 0;*/
+}
+
+.registrations-count {
+    line-height: 31px;
+    height: 30px;
+    display: inline-block;
+}
+
+/*.open-door-registrations.mobile {*/
+    /*text-align:right;*/
+/*}*/
+
+.open-door-registrations.bottom {
+    position: absolute;
+    top: 7px;
+    left: 360px;
+}
+
+.open-door-registrations.mobile .open-door-icon.registrations {
+    margin-left: 10px;
+    margin-right: 0;
+}
+
+.open-door-promo__new {
+    font-size: 16px;
+    font-weight: normal;
+    text-transform: none;
+    margin-left: 10px;
+}
+
+.open-door-text__new {
+    font-size: 18px;
+    font-weight: bold;
+    /*text-transform: uppercase;*/
+    margin-right: 10px;
+    padding-top: 2px;
+}
+
+.register_full .flat-button-red {
+    background: #ff0000;
+    line-height: 35px;
+    text-align: center;
+    color: #fff;
+    /*font-weight: bold;*/
+    font-size: 16px;
+    display: inline-block;
+    border-radius: 5px;
+    text-decoration: none;
+    padding: 0 39px;
+}
+
+.open-door-outer-wrapper  .register_full.mobile {
+    font-weight: bold;
+    background: #ff0000;
+    padding: 0 15px 0 25px;
+    display: inline-block;
+    height: 42px;
+    line-height: 42px;
+    margin-top: 4px;
+    border-radius: 0 5px 5px 0;
+    color: #fff;
+    font-size: 0;
+}
+.project-single-content .open-door-outer-wrapper {
+    max-width: 684px;
+}
+
+.open-door-outer-wrapper {
+    white-space: nowrap;
+    line-height: normal;
+}
+
+.open-door-outer-wrapper__outer {
+    display: inline-block;
+}
+
+.cancel-open-door__buttons__checkboxrow {
+    margin: 0;
+    font-size: 14px;
+
+}
+
+.cancel-open-door__buttons__checkboxrow .make-bold {
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.cancel-open-door__buttons__checkboxrow input[type=checkbox] {
+    display: none;
+}
+
+.cancel-open-door__buttons__checkboxrow input[type=checkbox]:checked + label span.checkbox {
+    background: #5bb700;
+    border-color: #5bb700;
+}
+
+.cancel-open-door__buttons__checkboxrow input[type=checkbox]:checked + label span.checkbox:after {
+    display: inline-block;
+}
+
+.cancel-open-door__buttons__checkboxrow span.checkbox {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    border: 1px solid #DDDDDD;
+    background: #fff;
+    vertical-align: text-bottom;
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.cancel-open-door__buttons__checkboxrow span.checkbox:after {
+    content: '';
+    display: none;
+    position: absolute;
+    width: 7px;
+    height: 4px;
+    background: transparent;
+    top: 5px;
+    left: 5px;
+    border: 2px solid #fff;
+    border-top: none;
+    border-right: none;
+    -webkit-transform: rotate(-45deg);
+    -moz-transform: rotate(-45deg);
+    -o-transform: rotate(-45deg);
+    -ms-transform: rotate(-45deg);
+    transform: rotate(-45deg);
+    box-sizing: content-box;
+    -moz-box-sizing: content-box;
+}
+
+.cancel-open-door__buttons {
+    margin-top: 10px;
+}
+
+.cancel-open-door__buttons__header {
+    color: #333333;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 18px;
+    text-align: center;
+}
+
+.cancel-open-door__buttons__header.done {
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 21px;
+}
+
+.mobile .cancel-open-door__buttons__header {
+    font-size: 20px;
+    line-height: 25px;
+    padding-top: 48px;
+}
+
+.mobile .cancel-open-door__buttons__subheader{
+    font-size: 14px;
+    line-height: 16px;
+    margin-top: 28px;
+}
+
+.cancel-open-door__buttons__subheader {
+    color: #999999;
+    font-size: 12px;
+    line-height: 14px;
+    margin-bottom: 15px;
+    text-align: center;
+    margin-top: 8px;
+}
+
+.cancel-open-door__buttons__confirm.active, .cancel-open-door__buttons__back.active {
+    width: 130px;
+}
+
+.order-button {
+    height: 40px;
+    width: 130px;
+    border: 1px solid #F4AE33;
+    border-radius: 5px;
+    background: #FCDC0D;
+    background: linear-gradient(180deg, #FCDC0D 0%, #F4BB27 100%);
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    line-height: 40px;
+    display: inline-block;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.mobile .order-button {
+    margin: 0px;
+}
+
+.order-cancel-button {
+    width: 247px;
+    border: 1px solid #DDDDDD;
+    border-radius: 5px;
+    height: 40px;
+    line-height: 40px;
+    display: inline-block;
+    text-align: center;
+    color: #999999;
+    font-weight: bold;
+    vertical-align: top;
+    font-size: 14px;
+}
+
+.buttons-row {
+    display: block;
+    text-align: center;
+}
+
+.mobile .buttons-row {
+    margin-top: 48px;
+}
+
+.cancel-open-door__canceled__wrapper {
+    color:  #30960C;
+    padding: 10px 0;
+    margin-top: 10px;
+    padding-bottom: 0px;
+}
+
+.mobile .cancel-open-door__canceled__wrapper {
+    padding-bottom: 10px;
+    margin-top: 0px;
+    background-color: white;
+}
+
+.cancel-open-door__canceled__title {
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 21px;
+}
+
+.cancel-open-door__canceled__subtitle {
+    font-size: 14px;
+    line-height: 19px;
+    text-align: center;
+}
+
+.open-door-registrations__required {
+    display: inline-block;
+    font-size: 11px;
+}
+
+.open-door-register-form__cell {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 16px;
+}
+
+.open-door-register-form__cell:first-child {
+    margin-left: 0;
+}
+
+.open-door-register-wrapper .popup-content .open-door-register-form__cell select,
+.open-door-register-wrapper .popup-content .open-door-register-form__cell input {
+    width: 201px;
+}
+
+
+@media (max-width: 384px) {
+    .open-door-container-mobile-advert {
+        padding-right: 0;
+    }
+}
+
+@media (max-width: 550px) {
+    .register_full.mobile .big {
+        display: none;
+    }
+    .register_full.mobile .smile {
+        font-size: 30px;
+        font-weight: normal;
+    }
+    .open-door-registrations__required {
+        display: block;
+    }
+    .open-door-registrations.mobile {
+        text-align: left;
+    }
+    .open-door-registrations.mobile .open-door-icon.registrations {
+        margin-left: 0;
+    }
+}
+
+@media (min-width: 550px) {
+    .register_full.mobile .big {
+        display: inline-block;
+        font-size: 15px;
+        vertical-align: middle;
+    }
+    .register_full.mobile .smile {
+        display: none;
+    }
+}
+
+.participants-list .schedule_controls {
+    display: block;
+    position: relative;
+}
+
+.participants-list .cancelled-info {
+    display: block;
+    font-weight: bold;
+    line-height: 16px;
+    margin-bottom: 10px;
+}
+
+/* switch */
+.switch-input {
+    display: none;
+}
+
+.switch-label {
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+    text-align: left;
+    font-size: 10px;
+    width: 30px;
+    height: 28px;
+    vertical-align: top;
+}
+
+.switch-text {
+    font-size: 12px;
+    font-weight: normal;
+    line-height: 16px;
+}
+
+.mobile .switch-text {
+    position: absolute;
+    left: 37px;
+    top: -1px;
+    width: 300px;
+}
+
+.mobile .switch-text {
+    font-size: 14px;
+}
+
+.switch-label:before, .switch-label:after {
+    content: "";
+    position: absolute;
+    margin: 0;
+    outline: 0;
+    top: 50%;
+    -ms-transform: translate(0, -50%);
+    -webkit-transform: translate(0, -50%);
+    transform: translate(0, -50%);
+    -webkit-transition: all 0.3s ease;
+    transition: all 0.3s ease;
+}
+
+.switch-label:before {
+    left: 0;
+    width: 28px;
+    height: 14px;
+    background-color: #fff;
+    border-radius: 8px;
+    top: 9px;
+    border: 1px solid #cdcdcd;
+}
+
+.mobile .switch-label:before,
+.mobile .switch-label:after {
+    top: 7px;
+
+}
+
+.switch-label:after {
+    left: 0;
+    top: 9px;
+    width: 14px;
+    height: 14px;
+    border: 1px solid #cdcdcd;
+    border-radius: 50%;
+}
+
+.switch-input:checked + .switch-label:after,
+.subscribed .switch-label:after {
+    background-color: #fff;
+    -ms-transform: translate(88%, -50%);
+    -webkit-transform: translate(88%, -50%);
+    transform: translate(88%, -50%);
+    border: 1px solid #00CC00;
+}
+
+.switch-input:checked + .switch-label:before,
+.subscribed .switch-label:before {
+    background-color: #00CC00;
+    border: 1px solid #00CC00;
+}
+
+.switch-input ~ .switch-text {
+    color: #999999;
+    cursor: pointer;
+}
+
+.passive-text {
+    color: #999999;
+    font-size: 14px;
+}
+
+.switch-input:checked ~ .switch-text {
+    color: #00CC00;
+}
+
+.custom_participant_comment {
+    margin-top: 5px;
+    resize: none;
+    /*display: flex !important;*/
+}
+
+
+.mobile .custom_participant_comment textarea {
+    width: 100%;
+    line-height: 20px;
+}
+
+.mobile div.custom_participant_comment {
+    width: 100%;
+}
+
+.custom_participant_comment textarea {
+    width: 380px;
+    max-width: 380px;
+    min-width: 380px;
+    padding: 7px 10px;
+    border: 1px solid #DDDDDD;
+    font-size: 12px;
+    line-height: 14px;
+    font-style: italic;
+    color: #666666;
+    display: inline-block;
+    margin-right: 10px;
+    vertical-align: text-top;
+    min-height: 30px;
+    resize: none;
+}
+
+.mobile .custom_comment_wrapper textarea {
+    width: unset;
+    max-width: unset;
+    min-width: unset;
+    border: none;
+    height: 30px;
+    font-size: 14px;
+    resize: none;
+    flex-grow:1;
+    flex-shrink:1;
+}
+
+.custom_comment_controls {
+    flex-shrink: 0;
+    flex-grow: 0;
+}
+
+.mobile .custom_comment_wrapper {
+    border: 1px solid #DDDDDD;
+    width: 100%;
+    max-width: 500px;
+    display:flex;
+}
+
+.custom_participant_comment input::placeholder,
+.custom_participant_comment input:-ms-input-placeholder,
+.custom_participant_comment input::-ms-input-placeholder
+{ /* Chrome, Firefox, Opera, Safari 10.1+ */
+    color: #999999;
+    opacity: 1; /* Firefox */
+}
+
+.custom_participant_comment .col, .custom_participant_comment .col img {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.custom_participant_comment .col img {
+    width: 16px;
+    height: 16px;
+    background-color: transparent;
+    vertical-align: text-bottom;
+}
+
+.custom_participant_comment .col {
+    font-size: 12px;
+    line-height: 14px;
+    color: #999999;
+}
+
+.custom_participant_comment.success .col.save {
+    color: #00C700;
+}
+
+.custom_participant_comment .col.save,
+.custom_participant_comment .col.delete {
+    padding: 5px;
+}
+
+.custom_participant_comment .col.separator {
+    height: 26px;
+    line-height: 26px;
+    width: 1px;
+    border-left: 1px solid #DDDDDD;
+    margin: 0 5px;
+}
+
+.custom_participant_comment.success .col:hover,
+.custom_participant_comment .col.delete:hover {
+    /*box-shadow: 0 0 3px 0 rgba(0,0,0,0.3);*/
+    cursor: pointer
+}
+
+.custom_participant_comment .col .img-success {
+    display: none;
+}
+
+.custom_participant_comment .col .img-gray {
+    display: inline-block;
+}
+
+.custom_participant_comment.success .col .img-gray {
+    display: none;
+}
+
+.custom_participant_comment.success .col .img-success {
+    display: inline-block;
+}
+
+.custom_participant_comment.empty .col {
+    display: none !important;
+}
+
+.mobile .custom_participant_comment .img-gray,
+.mobile .custom_participant_comment .img-success {
+    width: 18px;
+    height: 18px;
+}
+
+.mobile .custom_participant_comment .col.delete img {
+    width: 20px;
+    height: 20px;
+    padding-right: 5px;
+}
+
+.mobile .custom_participant_comment .separator {
+    height: 24px;
+}
+
+.mobile .custom_participant_comment input {
+    width: calc(100% - 80px);
+}
+
+.mobile .empty.custom_participant_comment input {
+    width: 100% !important;
+    margin-right: 0px !important;
+}
+
+.participant-row.active .active-text,
+.participant-row .passive-text {
+    display: inline;
+}
+
+.participant-row.active .passive-text,
+.participant-row .active-text {
+    display: none;
+}
+
+.comment-controls-mob {
+    float: right;
+    height: 35px;
+    line-height: 35px;
+}
+
+.register-input.error {
+    background: #facdcd;
+    border: 1px solid #ff8887 !important;
+}
+
+.open-door-participants-wrapper.mobile .popup-content {
+    padding: 0px !important;
+    height: 100%;
+}
+
+.participants-address-container {
+    height: 100%;
+}
+
+.open-door-participants-wrapper.cancelling .title-wrapper,
+.open-door-participants-wrapper.cancelling .font20,
+.open-door-participants-wrapper .participants-address-wrapper.inactive .address {
+    color: #999999 !important;
+}
+
+.cancel-open-door__wrapper,
+.cancel-open-door__wrapper__done {
+    max-width: 650px;
+    background-color: #E9E9E9;
+}
+
+.mobile .cancel-open-door__wrapper__done {
+    width: 100%;
+    max-width: unset;
+    background-color: white;
+    padding: 0;
+    height: 100%;
+}
+
+.cancel-open-door__wrapper__done {
+    padding-bottom: 50px;
+    padding-top: 40px;
+}
+
+.main-content .cancel-open-door__wrapper__done {
+    max-width: 650px;
+}
+
+.mobile .main-content.cancel-open-door__wrapper {
+    width: 100%;
+    text-align: center;
+    background-color: white;
+    max-width: none;
+    padding: 0 10px;
+    height: 100%;
+}
+
+.mobile .main-content .cancel-open-door__buttons {
+    background-color: white;
+    text-align: center;
+    margin-top: 0px;
+    width: 100%;
+}
+
+.filled_block .advert-contact-button-big {
+    width: 255px;
+    font-size: 13px;
+    line-height: 50px;
+    height: 50px;
+    border: 1px solid #E9EBEB;
+    border-radius: 4px;
+    color: #D9111B;
+    background-color: white;
+    display: block;
+    vertical-align: middle;
+    text-align: center;
+    margin-top: 8px;
+}
+
+.filled_block .advert-contact-button-big.phone {
+    font-size: 22px;
+}
+
+.filled_block .email-icon {
+    background: url('../svg/chat/mail.svg') center center no-repeat;
+    width: 30px;
+    height: 50px;
+    display: inline-block;
+    vertical-align: bottom;
+}
+
+.filled_block .start-chat-icon {
+    background: url('../svg/chat/chat.svg') center center no-repeat;
+    width: 30px;
+    height: 50px;
+    display: inline-block;
+    vertical-align: bottom;
+    margin-bottom: 0px;
+}
+
+.filled_block .phone-button-subtitle {
+    color: #999;
+    display: inline-block;
+    width: 100%;
+    font-size: 12px;
+    text-align: center;
+    width: 255px;
+    margin-top: 2px;
+}
+
+.filled_block {
+    padding-bottom: 40px;
+}
+
+.open-door-register-wrapper.desktop .filled_block {
+    padding-bottom: 10px;
+}
+
+.open-door-register-wrapper.desktop .advert-contact-button-big.phone {
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 38px;
+    height: 38px;
+    border: none;
+    color: #333;
+    background-color: unset;
+    user-select: all;
+}
+
+.participants__schedule-filled__header {
+    line-height: 23px;
+    width: 100%;
+    background-color: #EF8A1E;
+    color: #ffffff;
+    font-size: 14px;
+    text-align: center;
+}
+
+.participants-address-wrapper .open-door__filled {
+    background: url('../svg/open_door/attention.svg') center center no-repeat;
+    display: inline-block;
+    background-size: 20px;
+    width: 20px;
+    height: 20px;
+    top: 14px;
+    left: 45px;
+    z-index: 3;
+    position: absolute;
+}
+
+.participants__controls {
+    margin-right: 28px;
+}
+
+.mobile .participants__controls {
+    display: flex;
+    align-items: center;
+}
+
+.participants__controls__change-date {
+    border: 1px solid #EF8A1E;
+    border-radius: 5px;
+    height: 31px;
+    line-height: 31px;
+    color: #EF8A1E;
+    font-size: 12px;
+    display: inline-block;
+    padding: 0 15px;
+}
+
+.participants__controls__cancel {
+    color: #999999;
+    font-size: 11px;
+    line-height: 12px;
+    margin-top: 7px;
+    text-align: center;
+}
+
+.mobile .participants__controls__cancel {
+    margin-top: 0;
+    margin-left: 15px;
+}
+
+.mobile .participants__filled__change__buttons .participants__controls__cancel {
+    margin-top: 7px;
+    margin-left: 0;
+}
+
+.reservation_comment {
+    line-height: normal;
+}
+
+.mobile .reservation_comment {
+    background: #ffffff;
+    padding-left: 20px;
+    color: #666666;
+}
+
+#fancybox-content .open-door-participants-wrapper .registered {
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 18px;
+    margin: 19px 0 5px 0;
+}
+
+.participants__filled__change__wrapper {
+    background: #E9F4D2;
+    padding: 0 28px 13px 75px;
+}
+
+.participants__filled__change__title {
+    color: #333333;
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 19px;
+    margin-bottom: 5px;
+}
+
+.participants__filled__change__container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.participants__filled__change__buttons__change {
+    border: 1px solid #00C200;
+    border-radius: 5px;
+    background-color: #00C200;
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 31px;
+    padding: 0 20px;
+    display: inline-block;
+}
+
+.participants__filled__change__buttons__nochange {
+    border: 1px solid #00C200;
+    border-radius: 5px;
+    line-height: 31px;
+    color: #00C200;
+    font-size: 12px;
+    padding: 0 20px;
+    display: inline-block;
+}
+
+.participants__filled__change__times__wrapper {
+    display: flex;
+    align-items: flex-end;
+}
+
+.participants__filled__change__times__hour__wrapper label {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 0;
+    line-height: 16px;
+    color: #BCBCBC;
+    text-transform: capitalize;
+}
+
+.participants__filled__change__times__hour__input {
+    width: 80px;
+    height: 40px;
+    border: 1px solid #dddddd;
+    display: inline-block;
+    font-size: 24px;
+    padding: 5px 0 5px 11px;
+    outline: none;
+    vertical-align: top;
+    border-radius: 3px;
+}
+
+.participants__filled__change__times__hour__input__wrapper {
+    position: relative;
+    display: inline-block;
+    color: #000000;
+}
+
+.participants__filled__change__times__hour__title {
+    position: absolute;
+    font-size: 13px;
+    bottom: -4px;
+    right: 15px;
+}
+
+.mobile .participants__filled__change__times__hour__title {
+    bottom: 5px;
+}
+
+.participants__filled__change__times__controls__button {
+    display: block;
+    border: 1px solid #dddddd;
+    border-radius: 3px;
+    height: 18px;
+    width: 18px;
+    background: #fff;
+}
+
+.participants__filled__change__times__controls {
+    display: inline-block;
+    vertical-align: bottom;
+}
+
+.participants__filled__change__times__controls__button.plus {
+    margin-bottom: 2px;
+    background: url(../svg/order/arrow_up1.svg) center center no-repeat #fff;
+    background-size: 14px;
+}
+
+.participants__filled__change__times__controls__button.minus {
+    background: url(../svg/order/arrow_down.svg) center center no-repeat #fff;
+}
+
+.participants__filled__change__times__hour__wrapper__separator {
+    display: inline-block;
+    vertical-align: text-bottom;
+    height: 38px;
+    line-height: 38px;
+    margin: 0 5px;
+}
+
+.participants__filled__change__buttons {
+    padding-top: 14px;
+}
+
+.mobile .participants__filled__change__buttons {
+    display: inline-block;
+    width: auto;
+}
+
+.participants__filled__change__buttons__second {
+    line-height: normal;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.participants__filled__change__bottom {
+    margin-top: 2px;
+    line-height: 16px;
+    color: #000000;
+    font-size: 12px;
+}
+
+.participants__filled__change__bottom .reservations_counter,
+.participants__filled__change__bottom .reservations_token2 {
+    font-weight: bold;
+}
+
+.cancel-add {
+    cursor: pointer;
+}
+
+.open-door-confirm__title {
+    font-size: 18px;
+    line-height: 21px;
+    color: #30960C;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 35px;
+}
+
+.open-door-participants-wrapper.mobile .title-bar {
+    border-bottom: 1px solid #dfdfdf;
+}
+
+.open-door-confirm__date {
+    background: #EDF4D3;
+    color: #30960C;
+    font-size: 16px;
+    text-align: center;
+    height: 40px;
+    line-height: 40px;
+    margin-top: 10px;
+}
+
+.open-door-confirm__buttons {
+    margin-top: 52px;
+    text-align: center;
+}
+
+.mobile .open-door-confirm__buttons .order-button {
+    width: 247px;
+    display: block;
+    line-height: 40px;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.mobile .open-door-confirm__buttons .order-cancel-button {
+    width: 247px;
+    display: block;
+    border: 1px solid #F4AE33;
+    color: #D9111B;
+    font-weight: normal;
+}
+
+.mobile .open-door-confirm__wrapper {
+    height: 100%;
+}
+
+.mobile .open-door-confirm__wrapper .reservation_comment {
+    background: transparent;
+}
+
+.participants__filled__nochange {
+    padding: 5px 0;
+    color: #D9111B;
+    text-align: left;
+    line-height: normal;
+}
+
+.open-door-outer-wrapper.project-mobile-add {
+    position: absolute;
+    bottom: 0;
+}
+
+.open-door-outer-wrapper.project-mobile-add.full {
+    top: 269px;
+}
+
+.project-mobile-add .open-door-wrapper {
+    position: unset;
+}
+
+.project-mobile-add .open-door-wrapper .open-door-text {
+    font-size: 14px;
+    padding-left: 20px;
+}
+
+.project-mobile-add .open-door-wrapper .open-door-text:after {
+    display: none;
+}
+
+.project-mobile-add .open-door-wrapper .open-door-container {
+    height: 20px;
+    line-height: 20px;
+}
+
+.project-mobile-add .open-door-wrapper .open-door-icon {
+    /*background-size: 20px;*/
+    width: 20px;
+    height: 20px;
+    border: none;
+    left: -10px;
+    bottom: 0;
+    top: unset;
+    border-radius: 10px;
+    position: absolute;
+}
+
+.project-mobile-add .open-door-wrapper .open-door-icon {
+    background: url(../svg/open_door/add_small_green.svg) center center no-repeat;
+}
+
+.project-mobile-add.registered .open-door-wrapper .open-door-icon {
+    background: url(../svg/open_door/add_small_grey.svg) center center no-repeat;
+}
+/** add cancel popup */
+.popup__right__cancel__add__wrapper {
+    margin-left: 72px;
+    width: 345px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.popup__container .small-text {
+    font-size: 12px;
+    line-height: 14px;
+    color: #333;
+}
+
+.popup__container .bolder-text {
+    font-size: 14px;
+    line-height: 16px;
+    color: #333;
+    font-weight: bold;
+}
+
+.popup__container .bolder-text.bolder-error {
+    font-size: 16px;
+}
+.popup__container .bolder-text-bigger {
+    color: #333;
+    font-size: 16px;
+    line-height: 18px;
+    font-weight: bold;
+}
+
+.popup__container .cancel-text {
+    font-size: 12px;
+    line-height: 14px;
+    color: #d9111b;
+}
+
+.popup__container .cancel-text:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}
+
+.mt-40 {
+    margin-top: 40px;
+}
+
+.mt-12 {
+    margin-top: 12px;
+}
+
+.mt-32 {
+    margin-top: 32px;
+}
+
+.mt-4 {
+    margin-top: 4px;
+}
+
+
+.add-icon {
+    height: 20px;
+    width: auto;
+    vertical-align: middle;
+}
+
+.add-info-row {
+    display: flex;
+    height: 32px;
+    line-height: 32px;
+    flex-direction: row;
+}
+
+.add-info-row .img-col {
+    width: 32px;
+    height: 32px;
+    margin-right: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.add-info-row .img-col img {
+    margin: auto;
+}
+
+.add-info-row .add-text {
+    display: inline-block;
+    flex-shrink: 0;
+    flex-grow: 0;
+    line-height: 32px;
+}
+
+.add-info-row .add-text:first-letter {
+    text-transform: capitalize;
+}
+
+.reservation-spinner {
+    text-align: center;
+}
+
+.project-open-door-wrapper .open-door-text:first-letter {
+    text-transform: capitalize;
+}
+
+.project-open-door-wrapper .open-door-text {
+    width: 129px;
+}
+
+.old-reservation-details {
+    opacity: 0.5;
+}
+
+.details-gap {
+    margin-bottom: 60px;
+}
+
+.large-text-phone {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.old-reservation-details .old-reservation-icon
+, .active-reservation-details .active-reservation-icon{
+    display: inline-block !important;
+}
+
+.old-reservation-details .active-reservation-icon,
+.active-reservation-details .old-reservation-icon {
+    display: none !important;
+}
+
+/** long-door */
+.open-door-wrapper.long-door {
+    width: calc(100% - 48px);
+    max-width: 320px;
+    left: 20px;
+    bottom: 0;
+}
+
+.open-door-wrapper.long-door .open-door-text {
+    padding-left: 15px;
+    width: 100%;
+}
+
+.long-door .open-door-text {
+    font-size: 14px;
+    height: 22px;
+    line-height: 22px;
+    vertical-align: middle;
+}
+
+.long-door .open-door-text .accent {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.long-door-hour {
+    display: none;
+}
+
+
+@media (min-width: 360px) {
+    .long-door-hour {
+        display: inline;
+    }
+}
+
+.open-door-wrapper.mobile.long-door .open-door-container {
+    line-height: 22px;
+    height: 22px;
+}
+
+.open-door-wrapper.mobile .open-door-container .open-door-text:after {
+    border-width: 22px 10px 0 0;
+    font-size: 12px;
+}
+
+.sidebar-content .open-door-wrapper.mobile .open-door-container .open-door-text:after {
+    border-width: 24px 10px 0 0;
+}
+
+.long-door .open-door-container .register {
+    width: 28px;
+    vertical-align: middle;
+}
+
+.strips-on-top .open-door-outer-wrapper {
+    position: relative;
+    width: 100%;
+    height: 22px;
+    margin-top: 2px;
+    pointer-events: auto;
+}
+

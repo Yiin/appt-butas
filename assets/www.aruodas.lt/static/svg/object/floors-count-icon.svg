@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="17" height="17">
+	<path fill="none" stroke="#A0A0A0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" transform="translate(8.5182 8.40753)" d="M6.9819999 0L0 6.9993334" fill-rule="evenodd"/>
+	<path fill="none" stroke="#A0A0A0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" transform="translate(11.5 8.40753)" d="M0 0L4 0L4 3.9291999" fill-rule="evenodd"/>
+	<path fill="none" stroke="#A0A0A0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" transform="translate(0.5 0.499959)" d="M0 14.906901L0 10.906901L4 10.906901L4 6.9069014L8 6.9069014L8 2.906908L12 2.906908L12 0" fill-rule="evenodd"/>
+</svg>

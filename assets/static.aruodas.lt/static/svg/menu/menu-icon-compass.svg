@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="12px" height="12px" viewBox="0 0 12 12" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>compass</title>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="compass" transform="translate(0, 0)" fill="#A1A1A1" fill-rule="nonzero">
+            <!-- Compass circle -->
+            <circle cx="6" cy="6" r="5.5" fill="none" stroke="#A1A1A1" stroke-width="0.8"/>
+            <!-- North needle (top triangle) -->
+            <path d="M 6 1.5 L 7 4.5 L 6 3.5 L 5 4.5 Z" fill="#A1A1A1"/>
+            <!-- Center dot -->
+            <circle cx="6" cy="6" r="0.8" fill="#A1A1A1"/>
+        </g>
+    </g>
+</svg>

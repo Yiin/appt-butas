@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="38px" height="38px" viewBox="0 0 38 38" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 46.2 (44496) - http://www.bohemiancoding.com/sketch -->
+    <title>home</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="www" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="2_atviros_durys_skelbimo_viduje-www" transform="translate(-93.000000, -110.000000)" fill-rule="nonzero">
+            <g id="home" transform="translate(93.000000, 110.000000)">
+                <circle id="Oval" fill="#797979" cx="19" cy="19" r="19"></circle>
+                <path d="M38,18.9504919 C38,18.7851481 37.9978932,18.6203996 37.9938248,18.4560976 L27.041488,7.23809524 L12.5342459,8.34601761 L12.5342459,21.751216 L11.7619048,31.3257518 L18.2410414,37.9620498 C18.6249962,37.9863082 19.011639,38 19.4016237,38 C29.6731582,38 38,29.471178 38,18.9504919 Z" id="Shape" fill="#414040"></path>
+                <polygon id="Shape" fill="#FFFFFF" points="11.7619048 7.23809524 11.7619048 31.6666667 13.7976481 31.6666667 13.7976481 9.22200259 26.0118757 9.22200259 26.0118757 31.6666667 28.047619 31.6666667 28.047619 7.23809524"></polygon>
+                <polygon id="Shape" fill="#FFFFFF" points="22.6190476 28.8424833 12.6666667 30.7619048 12.6666667 9.04761905 22.6190476 10.9670405"></polygon>
+                <circle id="Oval" fill="#414040" cx="21.7142857" cy="19" r="1"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

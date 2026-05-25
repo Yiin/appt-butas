@@ -1,0 +1,534 @@
+.numai__full__ad-text {
+    font-weight: normal;
+    display: inline-block;
+    max-width: 250px;
+    vertical-align: middle;
+}
+
+.numai__full__advert-link {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+
+/** increase click area */
+.numai-link {
+    display: block;
+    width: 100%;
+}
+.numai-v2 {
+    padding: unset;
+}
+
+.numai-v2 .numai-link {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.numai-v2 .numai__full__ad-text {
+    max-width: unset;
+}
+
+.numai-v2-margin {
+    margin-top: 10px;
+}
+
+.numai-v2 .numai__full__advert-link {
+    margin-left: 15px;
+}
+
+.obj-details dt.numai-v2-margin {
+    padding: unset;
+    height: 35.5px;
+    line-height: 35.5px;
+}
+
+.numai-link.telia-link {
+    display: block;
+    width: 100%;
+    height: 30px;
+    line-height: 30px;
+}
+.numai-link.tele2-link {
+    display: block;
+    width: 100%;
+    height: 30px;
+    line-height: 30px;
+}
+
+.numai-link.enefit-link {
+    display: block;
+    width: 100%;
+    height: 40px;
+    line-height: 40px;
+    vertical-align: middle;
+    margin-top: -18px;
+}
+
+.numai__full__advert-link__logo {
+    background: url('../../img/numai/NUMAI_logo_colours__v_1.svg') center center no-repeat;
+    display: inline-block;
+    width: 90px;
+    height: 19px;
+    background-size: 89px;
+}
+
+.plote__full__advert-link__logo.enefit-logo {
+    margin-bottom: 10px;
+    background: url('../../svg/enefit/enefit_logo__v_1.svg') center center no-repeat;
+    display: inline-block;
+    width: 80px;
+    height: 40px;
+    background-size: 80px 40px;
+}
+
+.enefit-advert-link {
+    position: relative;
+}
+
+.plote__full__advert-link__arrow.enefit-arrow{
+    background: url('../../svg/enefit/arrows__v_1.svg') center center no-repeat;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    bottom: 22px;
+    margin: 0;
+    left: 90px;
+}
+
+.numai__full__advert-link__arrow {
+    background: url('../../img/numai/right-arrow__v_1.svg') center center no-repeat;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+}
+
+.numai__full__application__container {
+    padding: 29px 50px;
+    width: 800px;
+    box-sizing: border-box !important;
+}
+
+.numai__full__application__container * {
+    box-sizing: border-box !important;
+}
+
+.numai__full__application__logo {
+    background: url('../../img/numai/NUMAI_logo_colours__v_1.svg') center center no-repeat;
+    height: 33px;
+}
+
+.numai__full__application__promo {
+    margin-top: 15px;
+    color: #333333;
+    font-size: 16px;
+    letter-spacing: 0;
+    line-height: 23px;
+    text-align: center;
+}
+
+.numai__full__application__address {
+    margin-top: 15px;
+    background-color: #E5DEF8;
+    color: #4A19CF;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 40px;
+    text-align: center;
+}
+
+.numai__full__application__padding {
+    padding: 0 30px;
+}
+
+.numai__full__application__prices {
+    margin-top: 15px;
+    font-size: 0;
+}
+
+.numai__full__application__prices__column {
+    display: inline-block;
+    width: 200px;
+    margin-right: 20px;
+    vertical-align: top;
+}
+
+.numai__full__application__prices__column:last-child {
+    margin-right: 0;
+}
+
+.numai__full__application__column__label {
+    color: #4A19CF;
+    font-size: 13px;
+    line-height: 16px;
+}
+
+.numai__full__application__column__input__container {
+    background-color: #F7F7F7;
+    color: #333333;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 40px;
+    height: 40px;
+}
+
+.numai__full__application__column__input {
+    padding: 0 10px;
+    display: inline-block;
+}
+
+.numai__full__application__column__desc {
+    color: #999999;
+    font-size: 12px;
+    line-height: 16px;
+}
+
+.numai__full__application__loan__subtext {
+    margin-top: 15px;
+    color: #333333;
+    font-size: 16px;
+    line-height: 33px;
+    text-align: center;
+}
+
+.numai__full__application__loan__subtext span {
+    color: #4A19CF;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 21px;
+}
+
+.numai__full__application__loan__text {
+    color: #333333;
+    font-size: 30px;
+    line-height: 33px;
+    text-align: center;
+}
+
+.numai__full__application__plans {
+    margin-top: 20px;
+    font-size: 0;
+}
+
+.numai__full__application__plan {
+    display: inline-block;
+    /*width: 200px;*/
+    margin-right: 5px;
+    border: 2px solid #fff;
+    width: 210px;
+    padding: 3px;
+    cursor: pointer;
+}
+
+.numai__full__application__plan:last-child {
+    margin-right: 0;
+}
+
+.numai__full__application__plan.active {
+    border: 2px solid #4A19CF;
+    width: 210px;
+    padding: 3px
+}
+
+.numai__full__application__plan.active .numai__full__application__plan__row {
+    color: #4A19CF !important;
+}
+
+.numai__full__application__plan__label {
+    width: 80px;
+    background-color: #4A19CF;
+    color: #FFFFFF;
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 19px;
+    text-align: center;
+}
+
+.numai__full__application__plan__row {
+    height: 40px;
+    line-height: 40px;
+    background-color: #F7F7F7;
+    margin-top: 4px;
+    position: relative;
+    text-align: center;
+    color: #333333;
+}
+
+.numai__full__application__plan__row.one {
+    font-size: 14px;
+}
+
+.numai__full__application__plan__row.two {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.numai__full__application__plan__row.three {
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 16px;
+    padding-top: 5px;
+    margin-right: 5px;
+}
+
+.numai__full__application__plan__row.three:last-child {
+    margin-right: 0;
+}
+
+.numai__full__application__plan__row.three span {
+    font-weight: bold;
+}
+
+.numai__full__application__plan__row .tooltip {
+    display: none;
+    position: absolute;
+    border-radius: 3px;
+    background-color: rgba(0, 0, 0, 0.79);
+    color: #FFFFFF;
+    font-size: 11px;
+    line-height: 15px;
+    text-align: center;
+    z-index: 3;
+    top: 15px;
+    left: -70px;
+    width: 152px;
+    padding: 5px;
+}
+
+.numai__full__application__plan__info:hover .tooltip {
+    display: inline-block;
+}
+
+.numai__full__application__plan__colrow .numai__full__application__plan__row {
+    width: 97px;
+    display: inline-block;
+}
+
+.numai__full__application__plan__colrow .numai__full__application__plan__row:last-child {
+    width: 98px;
+}
+
+.numai__full__application__plan__info {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    background: url('../../img/numai/info__v_1.svg') center center no-repeat;
+    position: absolute;
+    top: 14px;
+    right: 10px;
+}
+
+.numai__full__application__more {
+    margin: 25px auto 0 auto;
+    height: 45px;
+    width: 260px;
+    border-radius: 3px;
+    background-color: #4A19CF;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 45px;
+    text-align: center;
+    display: block;
+}
+
+.numai__full__application__why {
+    margin-top: 10px;
+    color: #4A19CF;
+    font-size: 18px;
+    line-height: 23px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.numai__full__application__points {
+    margin-top: 10px;
+    margin-right: -50px;
+    margin-left: -50px;
+    position: relative;
+    font-size: 0;
+}
+
+.numai__full__application__points__line {
+    position: absolute;
+    /*height: 1px;*/
+    top: 45px;
+    z-index: 1;
+    background: linear-gradient(to right, #572F89 55%, #fff 0%) top/11px 1px repeat-x, /* top */
+    linear-gradient(#000 33%, #fff 0%) right/1px 10px repeat-y, /* right */
+    linear-gradient(to right, #000 33%, #fff 0%) bottom/10px 1px repeat-x, /* bottom */
+    linear-gradient(#000 33%, #fff 0%) left/1px 10px repeat-y; /* left */
+
+    width: 55px;
+    height: 1px;
+}
+
+.numai__full__application__points__line.one {
+    left: 87px;
+}
+
+.numai__full__application__points__line.two {
+    left: 203px;
+}
+
+.numai__full__application__points__line.three {
+    left: 316px;
+}
+
+.numai__full__application__points__line.four {
+    left: 431px;
+}
+
+.numai__full__application__points__line.five {
+    left: 544px;
+}
+
+.numai__full__application__points__line.six {
+    left: 659px;
+}
+
+.numai__full__application__point {
+    margin-top: 20px;
+    display: inline-block;
+    width: 114px;
+    vertical-align: top;
+    text-align: center;
+}
+
+.numai__full__application__point__icon {
+    height: 61px;
+    width: 60px;
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+}
+
+.numai__full__application__point__icon.one {
+    background: url('../../img/numai/1_icon__v_1.svg') center center no-repeat #fff;
+}
+
+.numai__full__application__point__icon.two {
+    background: url('../../img/numai/2_icon__v_1.svg') center center no-repeat #fff;
+}
+
+.numai__full__application__point__icon.three {
+    background: url('../../img/numai/3_icon__v_1.svg') center center no-repeat #fff;
+}
+
+.numai__full__application__point__icon.four {
+    background: url('../../img/numai/4_icon__v_1.svg') center center no-repeat #fff;
+}
+
+.numai__full__application__point__icon.five {
+    background: url('../../img/numai/5_icon__v_1.svg') center center no-repeat #fff;
+}
+
+.numai__full__application__point__icon.six {
+    background: url('../../img/numai/6_icon__v_1.svg') center center no-repeat #fff;
+}
+
+.numai__full__application__point__icon.seven {
+    background: url('../../img/numai/7_icon__v_1.svg') center center no-repeat #fff;
+}
+
+.numai__full__application__point__desc {
+    margin-top: 10px;
+    color: #4A19CF;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: center;
+    width: 90px;
+    display: inline-block;
+}
+
+.numai__full__application__column__input__det {
+    width: 49px;
+    background-color: #E5DEF8;
+    color: #4A19CF;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 40px;
+    text-align: center;
+    display: inline-block;
+}
+
+.numai__full__application__plan__colrow {
+    font-size: 0;
+}
+
+.plote__full__advert-link__logo {
+    background: url('../../img/numai/plote_logo.svg') center center no-repeat;
+    display: inline-block;
+    width: 89px;
+    height: 32px;
+    vertical-align: middle;
+}
+
+.plote__full__advert-link__logo.telia-logo {
+    background: url('../../svg/telia/telia-logo.svg') center center no-repeat;
+    display: inline-block;
+    height: 24px;
+    width: 63px;
+    vertical-align: middle;
+    margin-bottom: 2px;
+}
+
+.plote__full__advert-link__logo.tele2-logo {
+    background: url('../../svg/tele2/tele2_logo.svg') center center no-repeat;
+    display: inline-block;
+    height: 24px;
+    width: 63px;
+    vertical-align: middle;
+    margin-bottom: 7px;
+}
+
+.plote__full__advert-link__arrow {
+    background: url('../../img/numai/plote_right_arrow.svg') center center no-repeat;
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    margin-left: 7px;
+    vertical-align: middle;
+    background-size: 100% 100%;
+}
+
+.plote__full__advert-link__arrow.telia-arrow {
+    background: url('../../svg/telia/arrows.svg') center center no-repeat;
+    display: inline-block;
+    height: 15px;
+    width: 15px;
+    vertical-align: middle;
+}
+
+.plote__full__advert-link__arrow.tele2-arrow {
+    background: url('../../svg/tele2/tele2_arrows.svg') center center no-repeat;
+    display: inline-block;
+    height: 15px;
+    width: 15px;
+    vertical-align: middle;
+    margin-top:4px;
+}
+
+.plote__full__ad-text {
+    font-weight: normal;
+    display: inline-block;
+    max-width: 390px;
+    vertical-align: middle;
+}
+
+.plote__full__ad-text.large-text {
+    font-size: 14px;
+    line-height: 16px;
+    vertical-align: middle;
+}
+
+.plote__full__ad-text.large-text.enefit-text {
+    line-height: 40px;
+}
+
+.plote-ad {
+    line-height: 30px;
+}

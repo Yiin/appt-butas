@@ -1,0 +1,979 @@
+.user-account-credits {
+    font-weight: normal;
+    line-height: 32px;
+    white-space: nowrap;
+    color: #333333;
+}
+
+.user-account-credits span {
+    color: #f1c12f;
+}
+
+.user-account-credits.broker span {
+    color: #666;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+span.account-credits {
+    color: #666;
+    display: inline-block;
+    line-height: 21px;
+    margin-left: 0px;
+    font-size: 18px;
+    vertical-align: top;
+}
+
+.credits-card.skelbiu .account-credits {
+    margin-top: 5px;
+}
+
+.user-account-credits.broker .credit-types {
+    display: inline-block;
+    color: #666;
+    font-size: 12px;
+    line-height: 14px;
+    font-weight: normal;
+    text-align: left;
+    margin-left: 20px;
+}
+
+.user-account-credits.broker .credit-types div {
+    margin-bottom: 5px;
+}
+
+.user-account-credits.broker .credit-types .accent {
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 16px;
+}
+
+span.account-credits img {
+    margin-right: 20px;
+}
+
+.credit-cards {
+    display: table;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.credits-card {
+    border: 1px solid #dedede;
+    border-radius: 5px;
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    display: table-cell;
+    font-size: 12px;
+    line-height: 14px;
+    vertical-align: top;
+    width: 490px;
+}
+
+.credits-card:first-child {
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+
+.credits-card:nth-child(2) {
+    border-left: none;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+
+.user-account-container {
+    color: #666;
+    margin-bottom: 16px;
+}
+
+.user-account-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.user-account-menu li {
+    display: inline-block;
+    font-size: 14px;
+    padding: 16px 32px;
+    cursor: pointer;
+}
+
+.user-account-menu li a {
+    color: #666;
+}
+
+.user-account-menu li.selected-item {
+    background: #ececec;
+}
+
+.user-account-fill,
+.user-account-report {
+    border: 16px solid #ececec;
+    background: #fff;
+    /*background: #ECECEC;*/
+    /*padding: 16px;*/
+    position: relative;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.fill-bank,
+.fill-sms {
+    background: #fff;
+    display: inline-block;
+    width: 475px;
+    min-height: 325px;
+}
+
+.fill-sms {
+    float: right;
+}
+
+.fill-container {
+    padding: 24px 16px 8px 64px;
+    position: relative;
+    min-height: 312px;
+}
+
+.fill-type-title {
+    display: block;
+    margin: 0;
+    border-bottom: 1px solid #ececec;
+    line-height: 24px;
+    font-size: 13px;
+}
+
+.fill-bank-bonus-info-message {
+    color: red;
+    margin: 10px 0;
+}
+
+.fill-type-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.fill-sms-title-tooltip,
+.fill-sms-price-tooltip {
+    color: #fff;
+    position: relative;
+    background: #f1c131;
+    font-size: 12px;
+    padding: 3px 4px;
+    font-weight: bold;
+    margin-left: 4px;
+    line-height: 15px;
+}
+
+.fill-sms-title-tooltip span {
+    font-size: 11px;
+    font-weight: normal;
+}
+.fill-sms-title-tooltip:after {
+    right: 100%;
+    top: 50%;
+    border: solid transparent;
+    content: " ";
+    height: 0;
+    width: 0;
+    position: absolute;
+    pointer-events: none;
+    border-color: rgba(241, 193, 49, 0);
+    border-right-color: #f1c131;
+    border-width: 4px;
+    margin-top: -4px;
+}
+
+.fill-sms-price-tooltip:after {
+    bottom: 100%;
+    left: 10px;
+    border: solid transparent;
+    content: " ";
+    height: 0;
+    width: 0;
+    position: absolute;
+    pointer-events: none;
+    border-color: rgba(241, 193, 49, 0);
+    border-bottom-color: #f1c131;
+    border-width: 4px;
+    margin-left: -4px;
+}
+
+.fill-sms-price-tooltip__text,
+.fill-sms-price-tooltip__prices {
+    display: inline-block;
+    vertical-align: top;
+}
+
+.fill-bank-bonus-info {
+    background: #ececec;
+    position: absolute;
+    left: 0;
+    right: 16px;
+    top: 90px;
+    font-size: 12px;
+    padding: 0;
+}
+
+.fill-bank-special-bonus {
+    background: #ececec;
+    font-size: 0;
+    line-height: 0;
+    color: #333;
+    white-space: nowrap;
+    margin-top: 16px;
+    margin-left: -65px;
+    margin-bottom: 15px;
+}
+
+.fill-bank-special-bonus__icon-container {
+    display: inline-block;
+    width: 64px;
+    text-align: left;
+    /*line-height: 70px;*/
+    vertical-align: top;
+    margin-top: -10px;
+    padding-left: 15px;
+}
+
+.fill-bank-special-bonus__icon {
+    vertical-align: middle;
+}
+
+.fill-bank-special-bonus__text-container {
+    display: inline-block;
+    vertical-align: top;
+    font-size: 13px;
+    white-space: normal;
+    /*line-height: 70px;*/
+    width: 390px;
+    padding: 20px 16px 20px 0;
+}
+
+.fill-bank-special-bonus__text {
+    display: inline-block;
+    vertical-align: middle;
+    line-height: 15px;
+    width: 100%;
+}
+
+.bank-bonus-icon {
+    position: absolute;
+    top: -3px;
+    left: -19px;
+    width: 58px;
+}
+
+.fill-bonus-precent {
+    font-weight: bold;
+}
+
+.fill-bank-bonus-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.fill-bank-bonus-table td {
+    color: #1c8239;
+    font-weight: bold;
+    line-height: 28px;
+    text-align: center;
+}
+
+.fill-bank-bonus-table th {
+    font-weight: normal;
+    padding: 4px 8px;
+    text-align: center;
+    line-height: 28px;
+}
+
+.fill-bank-bonus-table th span {
+    color: #999;
+    font-size: 11px;
+}
+
+.fill-bank-bonus-table td,
+.fill-bank-bonus-table th {
+    border: 1px solid #dfdbdc;
+    -webkit-box-shadow: inset -1px -1px 3px -1px #ffffff;
+    box-shadow: inset -1px -1px 3px -1px #ffffff;
+}
+
+.fill-bank-bonus-table td:first-child,
+.fill-bank-bonus-table th:first-child {
+    padding-left: 32px;
+    text-align: left;
+    border-left: none;
+}
+
+.fill-container-part-right,
+.fill-container-part-left,
+.fill-fields-part-left,
+.fill-fields-part-right {
+    display: inline-block;
+    vertical-align: top;
+    position: relative;
+}
+
+.fill-container-part-right {
+    float: right;
+    text-align: left;
+}
+
+.fill-container-part-left {
+    width: 240px;
+    text-align: right;
+}
+
+.fill-bonus-info-title {
+    margin: 0;
+    line-height: 42px;
+}
+
+.fill-bonus-info-title span {
+    color: #f9c533;
+}
+
+.fill-bonus__christmas {
+    display: inline-block;
+    background: url(../svg/christmas/akcija_dovana.svg) center center
+        no-repeat;
+    width: 136px;
+    height: 119px;
+    flex-shrink: 0;
+}
+
+.fill-bank-form {
+    font-size: 12px;
+    line-height: 21px;
+    white-space: nowrap;
+    margin-top: 100px;
+}
+
+.fill-bank-form.custom {
+    margin-top: 0;
+}
+
+.fill-fields-part-left {
+    width: 183px;
+    text-align: right;
+    margin-right: 20px;
+    line-height: 30px;
+}
+
+.fill-bank-form .fill-fields-part-left {
+    width: 107px;
+    text-align: left;
+}
+
+.fill-fields-part-right {
+    line-height: 30px;
+}
+
+.form-text-input,
+.form-dropdown-input {
+    margin: 0;
+    padding: 0;
+    width: 187px;
+    border: 1px solid #dfdbdc;
+    background: #ececec;
+    -webkit-box-shadow: inset 0 0 3px 0 #ffffff;
+    box-shadow: inset 0 0 3px 0 #ffffff;
+    height: 21px;
+    vertical-align: middle;
+}
+
+.form-dropdown-input {
+    background: #ececec no-repeat center center;
+    width: 164px;
+    cursor: pointer;
+}
+
+.fill-bank-form .form-dropdown-input {
+    height: 32px;
+}
+
+.form-dropdown-input-icon {
+    vertical-align: middle;
+    cursor: pointer;
+    height: 32px;
+    width: 23px;
+}
+
+.form-dropdown-options {
+    display: none;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border: 1px solid #dedadb;
+    width: 187px;
+    position: absolute;
+    z-index: 5;
+    border-top: none;
+    margin-top: -4px;
+    left: 0;
+}
+
+.form-dropdown-options li {
+    background-color: #fff;
+    background-repeat: no-repeat;
+    background-position: center center;
+    width: 100%;
+    height: 32px;
+    border-top: 1px solid #f8f8f8;
+    cursor: pointer;
+}
+
+.form-dropdown-options li:hover {
+    background-color: #ececec;
+}
+
+.form-dropdown-options li:first-child {
+    border-top: none;
+}
+
+.dropdown-swedbank {
+    background-image: url(../svg/banks/swedbank.svg);
+    background-size: 100px;
+}
+
+.dropdown-swedbank2,
+.dropdown-direct_bl_swedbank_lt,
+.dropdown-swed_init_swedbank_lt
+{
+    background-image: url(../svg/banks/swedbank2.svg);
+    background-size: 100px;
+}
+
+.dropdown-seb,
+.dropdown-direct_bl_seb_lt {
+    background-image: url(../svg/banks/seb.svg);
+    background-size: 50px;
+}
+
+.dropdown-nordea {
+    background-image: url(../svg/banks/nordea.svg);
+    background-size: 110px;
+}
+.dropdown-dnb,
+.dropdown-direct_bl_luminor_lt,
+.dropdown-swed_init_luminor_lt {
+    background-image: url(../svg/banks/dnb.svg);
+    background-size: 80px;
+}
+.dropdown-danske {
+    background-image: url(../img/danskebankas_logo__v_5.png);
+}
+.dropdown-siauliu,
+.dropdown-paysera_sb,
+.dropdown-swed_init_siauliu_lt {
+    background-image: url(../svg/banks/paysera_sb__v_1.svg);
+    background-size: 80px;
+}
+
+.dropdown-citadele,
+.dropdown-paysera_parex,
+.dropdown-swed_init_citadele_lt {
+    background-image: url(../svg/banks/citadele.svg);
+    background-size: 110px;
+}
+
+.dropdown-paysera_hanza {
+    background-image: url(../svg/banks/paysera_hanza__v_1.svg);
+    background-size: 100px;
+}
+
+.dropdown-paysera_vb2 {
+    background-image: url(../svg/banks/paysera_vb2__v_1.svg);
+    background-size: 50px;
+}
+
+.dropdown-paysera_nord {
+    background-image: url(../svg/banks/paysera_nord__v_1.svg);
+    background-size: 80px;
+}
+
+.dropdown-paysera_lt_revolut {
+    background-image: url(../svg/banks/paysera_lt_revolut__v_1.svg);
+    background-size: 80px;
+}
+
+.dropdown-paysera_wallet {
+    background-image: url(../svg/banks/paysera_wallet__v_1.svg);
+    background-size: 80px;
+}
+
+.dropdown-paysera_lthand {
+    background-image: url(../svg/banks/paysera_lthand__v_1.svg);
+    background-size: 150px;
+}
+
+.dropdown-swed_init_revolut {
+    background-image: url(../svg/banks/revolut__v_1.svg);
+    background-size: 80px;
+}
+.dropdown-swed_every_pay_apple_pay {
+    position: relative;
+}
+
+.fill-fields-part-right .apple_pay_visual,
+.dropdown-swed_every_pay_apple_pay .apple_pay_visual,
+.fill-fields-part-right .apple_pay_visual_selected {
+    display: block;
+    height: 30px;
+    width: 100px;
+    left: 42px;
+    top: 1px;
+    position: absolute;
+    -apple-pay-button-type: plain;
+    -webkit-appearance: -apple-pay-button;
+    margin: auto;
+    vertical-align: middle;
+    -apple-pay-button-style: black;
+}
+
+.fill-fields-part-right .apple_pay_visual_selected {
+    top: 1px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.apple_pay_position_helper {
+    position: relative;
+    overflow: visible;
+}
+
+.dropdown-credit_card,
+.dropdown-paysera_card,
+.dropdown-swed_every_pay_card,
+.dropdown-swedbank_card {
+    background-image: url(../svg/banks/swed_every_pay_card__v_3.svg);
+    background-size: 65px;
+}
+
+#chooseBank.dropdown-moq {
+    background-image: url(../svg/banks/moq.svg);
+    background-size: 50px;
+}
+
+.dropdown-moq {
+    text-align: center;
+}
+
+.dropdown-moq .moq-akcija {
+    width: 101px;
+    height: 18px;
+    line-height: 18px;
+    vertical-align: top;
+    margin-top: 3px;
+    padding: 0;
+}
+.form-dropdown-options li img.moq {
+    height: 16px;
+}
+
+.bt-gold {
+    background: url(../img/add_button_background.png) left top repeat-x;
+    /*height: 32px;
+	width:138px;
+	font-size: 16px;
+	font-weight: bold;
+	margin:8px auto;*/
+    border: 1px solid #f4ae34;
+    border-bottom: 1px solid #e3930d;
+    border-right: 1px solid #e3930d;
+    color: #181312;
+    text-shadow: 1px 1px 0px #fae23c;
+    -webkit-box-shadow: 0px 0px 3px 1px rgba(120, 120, 120, 0.5);
+    -moz-box-shadow: 0px 0px 3px 1px rgba(120, 120, 120, 0.5);
+    box-shadow: 0px 0px 3px 1px rgba(120, 120, 120, 0.5);
+    cursor: pointer;
+}
+
+.bt-bank-fill {
+    margin: 16px 0;
+    line-height: 20px;
+    width: 128px;
+}
+
+.fill-sms-form {
+    font-size: 12px;
+    line-height: 21px;
+    white-space: nowrap;
+    margin-top: 8px;
+}
+
+.fill-sms-form .sms-operator-failing {
+    width: 100%;
+    margin: 5px 0;
+}
+
+.fill-sms-form .fill-fields-part-left {
+    text-align: left;
+}
+
+.form-radio-input {
+    margin: 0 4px 0 4px;
+    vertical-align: middle;
+}
+
+.form-radio-label:not(p) {
+    padding-left: 16px;
+    margin-left: 4px;
+    background: transparent url(../img/radio_unchecked.png) no-repeat left
+        center;
+}
+
+.form-radio-input:checked + .form-radio-label:not(p) {
+    background: transparent url(../img/radio_checked.png) no-repeat left
+        center;
+}
+
+.form-radio-label {
+    font-weight: bold;
+}
+
+.form-radio-label span {
+    font-weight: normal;
+    color: #999;
+}
+
+.form-radio-input:not(p) {
+    display: none;
+}
+
+.form-radio-input:checked ~ .fill-sms-price-tooltip {
+    display: block;
+}
+
+.fill-sms-price-tooltip:not(p) {
+    display: none;
+    width: 100%;
+    margin-left: 0;
+}
+
+#fillDisplaySmsCode {
+    display: none;
+}
+
+.fill-sms-code {
+    line-height: 36px;
+}
+
+.fill-sms-code span {
+    display: inline-block;
+    background: #eee;
+    height: 27px;
+    width: 18px;
+    margin-right: 1px;
+    vertical-align: middle;
+    line-height: 27px;
+    text-align: center;
+}
+
+.fill-sms-code span,
+.fill-sms-phone {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.bt-sms-refresh {
+    margin-top: 16px;
+    line-height: 20px;
+}
+
+/* user account report table */
+
+.account-report {
+    background: #fff;
+    padding: 16px;
+}
+
+.user-account-report-table {
+    border-collapse: collapse;
+    min-width: 512px;
+}
+
+.user-account-report-table th {
+    background: #ececec;
+    border-bottom: 1px solid #e3e3e3;
+    font-weight: normal;
+    font-size: 14px;
+    line-height: 32px;
+    padding-left: 16px;
+}
+
+.user-account-report-table td {
+    padding: 8px 8px 8px 16px;
+    border-bottom: 1px solid #e3e3e3;
+    font-size: 12px;
+    color: #171312;
+}
+
+.report-col-year-month {
+    vertical-align: top;
+    text-align: right;
+    font-size: 20px;
+}
+.report-col-day {
+    vertical-align: top;
+    background: #ececec;
+    width: 64px;
+    text-align: center;
+    color: #575b5e;
+    font-size: 20px;
+    padding-left: 8px;
+    border-left: 1px solid #e3e3e3;
+}
+td.report-col-hour {
+    vertical-align: middle;
+    padding-left: 8px;
+}
+
+.report-col-desc {
+    padding-left: 16px;
+}
+
+.report-desc-small {
+    font-size: 11px;
+    color: #666;
+}
+
+.report-col-desc a {
+    text-decoration: underline;
+}
+
+.col-price,
+.col-credits {
+    width: 80px;
+    text-align: right;
+}
+
+.col-price span,
+.col-credits span {
+    color: #999;
+}
+
+td.report-price-sub,
+.price-sub {
+    color: #df0b17;
+}
+
+td.report-price-add,
+.price-add {
+    color: #33ba16;
+}
+
+.report-row-show-more {
+    text-align: center;
+}
+
+.fill-sms-warning {
+    max-width: 205px;
+    margin-top: 10px;
+}
+
+.fill-sms-warning p {
+    margin: 0px;
+    line-height: 1.2;
+    white-space: normal;
+    font-size: 11px;
+}
+
+.fill-sms-left-text {
+    margin-top: 45px;
+    display: block;
+}
+
+.sms-number-text {
+    margin-top: 5px;
+}
+
+div.error-arrow {
+    display: inline-block;
+    background: #ffeeee;
+    line-height: 22px;
+    padding: 0 8px;
+    color: #ff3333;
+    margin-left: 5px;
+    font-size: 11px;
+    white-space: nowrap;
+    z-index: 1;
+}
+
+#invoiceRequisites .row label {
+    display: inline-block;
+    white-space: normal;
+    line-height: 11px;
+    min-height: 21px;
+    vertical-align: middle;
+}
+
+#invoiceRequisites .row input {
+    vertical-align: middle;
+}
+
+#invoiceRequisites .row label[for="invoice_comment"] {
+    vertical-align: top;
+}
+
+#invoiceRequisites .row label:after {
+    display: inline-block;
+    line-height: 21px;
+    min-height: 21px;
+    vertical-align: middle;
+    content: "\00A0";
+}
+
+.fill-bonus__title {
+    color: #d9111b;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 16px;
+    margin: 10px 0 20px;
+}
+
+.bonus__title__grey {
+    color: #666666;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 16px;
+    margin: 10px 0 20px;
+}
+
+.fill-bonus__title__sum {
+    /*color: #D9111B;*/
+    /*font-size: 15px;*/
+    /*font-weight: bold;*/
+    /*line-height: 17px;*/
+    /*margin-bottom: 5px;*/
+    color: #666;
+    font-size: 12px;
+    line-height: 14px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.fill-bonus__title__table {
+    display: flex;
+    align-items: center;
+}
+
+.fill-bonus__title__table table {
+    width: 100%;
+}
+
+.fill-bonus__title__table table td {
+    text-align: left;
+    width: 10%;
+    white-space: nowrap;
+    font-size: 12px;
+}
+
+.fill-bonus__conditions td {
+    color: #666666;
+    font-size: 12px;
+    line-height: 14px;
+}
+
+.fill-bonus__sums {
+    font-size: 12px;
+    font-weight: bold;
+    color: #d9111b;
+}
+
+.fill-bonus__sums.first {
+    color: #333333;
+}
+
+.fill-bonus__sums td {
+    color: #d9111b;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 14px;
+    padding-top: 10px;
+}
+
+.fill-bonus__table__title {
+    text-align: left !important;
+    font-size: 9px !important;
+    color: #666666;
+}
+
+.fill-bonus__title__grey {
+    color: #666666;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 16px;
+    margin: 10px 0 20px 0;
+}
+
+.fill-bonus__alink {
+    color: #d9111b;
+    font-size: 12px;
+    line-height: 14px;
+    font-weight: normal;
+    white-space: normal;
+}
+
+.fill-bonus__broker__title td {
+    text-align: left !important;
+    font-weight: bold;
+    color: #333333;
+    font-size: 12px;
+    padding-bottom: 10px;
+}
+
+/** credits expire tooltip */
+.icon-service-tooltip {
+    display: inline-block;
+    background: url("../svg/menu/i.svg") no-repeat center center
+        transparent;
+    background-size: 10px 10px;
+    width: 10px;
+    height: 10px;
+    cursor: pointer;
+    vertical-align: middle;
+    position: relative;
+    z-index: 99;
+}
+
+.user-account-credits.broker .credit-types div.icon-service-tooltip {
+    margin-bottom: 4px;
+}
+
+.icon-service-tooltip p {
+    display: none;
+    position: absolute;
+    bottom: -30px;
+    font-size: 11px;
+    height: auto;
+    left: 50%;
+    transform: translate(-50%, -100%);
+    text-align: left;
+    padding: 8px !important;
+    margin-left: 12px;
+    margin-top: -20px;
+    background: #fff;
+    border: 1px solid #dedede;
+    color: #666;
+    -webkit-box-shadow: 0 0 3px 1px rgba(200, 200, 200, 0.7);
+    box-shadow: 0 0 3px 1px rgba(200, 200, 200, 0.7);
+    line-height: 16px !important;
+    z-index: 3;
+    font-weight: 100;
+}
+
+.icon-service-tooltip:hover p {
+    display: block;
+}
+
+.icon-service-tooltip.tooltip-sk p {
+    right: -50px;
+    left: unset;
+    transform: translate(0%, -100%);
+}

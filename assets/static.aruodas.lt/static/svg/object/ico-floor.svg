@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>floor</title>
+	<g id="floor" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+		<path d="M16,4.4408921e-16 L16,1 L15.999,15 L16,16 L15,16 L0.999,15.999 L-3.33066907e-16,16 L4.4408921e-16,10 L5,10 L5,5 L10,5 L10,0 L16,4.4408921e-16 Z M11,0.999 L11,6 L10,6 L6,5.999 L6,11 L1,11 L0.999,14.999 L14.999,15 L15,1 L11,0.999 Z" id="Combined-Shape" fill="#A0A0A0"></path>
+	</g>
+</svg>
